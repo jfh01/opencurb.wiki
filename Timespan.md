@@ -53,8 +53,7 @@ Timespan applies overnight (midnight until 6am).
 Timespan applies during the morning and evening rush hours.
 ```
 {
-  time_of_day: 
-    [
+  time_of_day: [
       {from: "0730", 
        until: "0930"}, 
       {from: "1600", 
