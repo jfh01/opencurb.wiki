@@ -33,7 +33,7 @@ Defines an unrestricted parking zone with provision for snow emergencies
 { 
   rule: "No Parking - Tow Zone",
   priority: 2,
-  when: [[TimeSpan]] {
+  when: [TimeSpan] {
     designated_period {
       name: "Snow Emergency",
       apply: "only_during"
