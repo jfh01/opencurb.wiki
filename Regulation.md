@@ -63,7 +63,7 @@ Parking is allowed at all times, but limited to one hour between 9am and 6pm Mon
 }
 ```
 
-### Mixed no parking, parking, loading zone
+### Mixed no stopping, loading zone, parking
 No parking is allowed during rush hour (7am - 9:30am and 4pm - 6:30pm, Monday through Friday). During the day on weekdays, the location can be used as a commercial loading zone with a 30 minute time limit. Overnight and on weekends the location can be used as general parking. 
 ```
 {  
