@@ -10,7 +10,7 @@ CurbSpec is a data standard for describing urban curb regulations. It exists to 
 
 1. ***Adaptable:*** No two cities manage their curb in exactly the same way. CurbSpec is built as a standard that will support the many types of regulations and management practices in use today, and adapt to new models as they emerge.
 
-1. ***Future-friendly:*** How we use the curb is changing. Parking is priced based on demand, new transportation services are operating in our cities, and one day vehicles without humans behind the wheel may deliver people and goods to the curb. CurbSpec exists to help make these futures a reality and will grow and adapt as urban mobility evolves.
+1. ***Future-friendly:*** How we use the curb is changing. Cities are adjusting parking prices based on demand, new transportation services arriving on our streets, and vehicles without humans behind the wheel will one day deliver people and goods to the curb. CurbSpec exists to help make these futures a reality and will grow and adapt as urban mobility evolves.
 
 # Data Model
 | Object | Description |
