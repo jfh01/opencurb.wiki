@@ -42,4 +42,22 @@ Defines an unrestricted parking zone with provision for snow emergencies
 
 ```
 
-### 
+### Time limited parking during certain hours
+Parking is allowed at all times, but limited to one hour between 9am and 6pm Monday through Friday.
+```
+{  
+  rule: "Parking",
+  priority: 4,
+  time_limit: {
+    minutes: 120,
+    applies: [TimeSpan] {
+      days_of_week: {
+        days: ["Mo", "Tu", "We", "Th", "Fr"]
+      },
+      time_of_day: {
+        from: "0900",
+        until: "1800"
+      }
+    }
+  }
+}
