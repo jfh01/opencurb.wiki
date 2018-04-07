@@ -21,3 +21,25 @@ For any particular combination of _who_, _what_, _when_, and _priority_, there s
 | priority | `int` (values: `1-4`) | Determines when this regulation should supersede or be superseded per the list of [[regulation priorities]] | |
 | time_limit | `object`  | A [[TimeLimit]] object that defines the length of time the curb may be used under this regulation | | 
 | payment | `object` | A [[Payment]] object that defines costs associated with the use of the curb | |
+
+# Examples
+### Unrestricted parking
+Defines an unrestricted parking zone with provision for snow emergencies
+```
+{  
+  rule: "Parking",
+  priority: 4
+}
+{ 
+  rule: "No Parking - Tow Zone",
+  priority: 2,
+  when: [[TimeSpan]] {
+    designated_period {
+      name: "Snow Emergency",
+      apply: "only_during"
+    }
+}
+
+```
+
+### 
