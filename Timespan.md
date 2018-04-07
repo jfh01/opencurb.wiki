@@ -109,7 +109,7 @@ Timespan applies during designated construction hours (7am until 7pm) for the da
 ```
 
 ### Alternate side parking for overnight snow removal
-Timespan applies on odd number days of between December 1st and March 31st from 1am until 6am.
+Timespan applies on odd number days between December 1st and March 31st from 1am until 6am.
 ```
 {
   days_of_month: ['odd'],
