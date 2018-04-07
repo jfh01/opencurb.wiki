@@ -15,7 +15,8 @@ CurbSpec is a data standard for describing urban curb regulations. It exists to 
 # Data Model
 | Object | Description |
 | :--- | :--- | 
-| ***[[Location]]*** | Identifies a particular section of curb to which regulations may apply |
-| ***[[Regulation]]*** | Specifies a regulation that affects a [[Location]] |
+| ***[[Location]]*** | Identifies a particular section of curb to which [[Regulations | Regulation]] may apply |
+| ***[[Regulation]]*** | A set of [[Rules|Rule]] that applies to a [[Location]] during a particular [[Timespan]]|
+| ***[[Rule]]*** | A [[Regulation]] may have one or more [[Rules|Rule]] that define what particular curb users can and cannot do when a the [[Regulation]] is in effect | 
 | ***[[Timespan]]*** | Defines a span of time when a [[Regulation]] or other condition applies |
-| ***[[User]]*** | Defines a type of curb user |
+| ***[[UserClass]]*** | Defines a category of road user for which a [[Rule]] may be applied. Can be used to denote permit holders, vehicle types, intended function, and more. |
