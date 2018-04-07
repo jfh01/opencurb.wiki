@@ -1,0 +1,2 @@
+# General
+A regulation defines a rule that applies to a particular [[Location]]. A given point on the curb may be subject to multiple regulations that apply at different [[times|Timespan]] or to different [[Users|User]]. It is possible to fully resolve all the applicable regulations at a given location to determine whether a given use scenario is allowed. It is also possible to programmatically identify locations with conflicting or ambiguous regulations.
