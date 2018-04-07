@@ -50,7 +50,7 @@ Parking is allowed at all times, but limited to one hour between 9am and 6pm Mon
   priority: 4,
   time_limit: {
     minutes: 120,
-    applies: [TimeSpan] {
+    when: [TimeSpan] {
       days_of_week: {
         days: ["Mo", "Tu", "We", "Th", "Fr"]
       },
@@ -61,3 +61,59 @@ Parking is allowed at all times, but limited to one hour between 9am and 6pm Mon
     }
   }
 }
+```
+
+### Mixed no parking, parking, loading zone
+No parking is allowed during rush hour (7am - 9:30am and 4pm - 6:30pm, Monday through Friday). During the day on weekdays, the location can be used as a commercial loading zone with a 30 minute time limit. Overnight and on weekends the location can be used as general parking. 
+```
+{  
+  rule: "No Stopping - Tow Zone",
+  priority: 3,
+  when: { [TimeSpan]
+    days_of_week: {
+      days: ["Mo", "Tu", "We", "Th", "Fr"]
+    },
+    time_of_day: [
+      {from: "0700", until: "0930"},
+      {from: "1600", until: "1830}
+    ]
+  }
+}
+{
+  rule: "Commercial Loading Zone",
+  priority: 4,
+  when: { [TimeSpan]
+    days_of_week: { 
+      days: ["Mo", "Tu", "We", "Th", "Fr"]
+    },
+    time_of_day: {
+      from: "0930", until: "1600"}
+    }
+  },
+  time_limit: { [TimeLimit]
+    minutes: 30
+  }
+}
+{
+  rule: "Parking",
+  priority: 4,
+  when: { [TimeSpan]
+    days_of_week: {
+      days: ["Mo", "Tu", "We", "Th", "Fr"]
+    },
+    time_of_day: [
+      {from: "0000", until: "0700"},
+      {from: "1600", until: "0000"}
+    ]
+  }
+}
+{
+  rule: "Parking",
+  priority: 4,
+  when: { [TimeSpan]
+    days_of_week: {
+      days: ["Sa", "Su"]
+    }
+  }
+}
+```
