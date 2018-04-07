@@ -1,7 +1,9 @@
 # General
-Curb [[Regulations|Regulation]] are often applied differently to different road users. For example, street parking may be reserved for vehicles displaying a resident parking permit with a specific zone number. Or, a section of curb may be reserved for vehicles operating as ride share/TNC services.
+Curb [[Regulations|Regulation]] are often applied differently to different road users. For example, street parking may be allowed but only for vehicles displaying a resident parking permit with a specific zone number. Or, a section of curb may be reserved for pick up and drop off by vehicles providing ride share services.
 
-A UserClass can define a type of vehicle, permit, or service for which a [[Rule]] may be applied. Each jurisdiction will determine how they want to differentiate between types of road users and define the appropriate UserClass definitions. A given vehicle may fall into multiple user classes depending on activity and circumstance (for example, a car may be operated as a ride share vehicle and display a resident parking permit).
+A UserClass can define a type of vehicle, permit, or service for which a [[Rule]] may be applied. Each jurisdiction will determine how they want to differentiate between types of road users and define the appropriate UserClass definitions. 
+
+A given vehicle may fall into multiple user classes depending on activity and circumstance (for example, a car may be operated as a ride share vehicle and display a resident parking permit).
 
 # Definition
 | field | format  | description | example | 
