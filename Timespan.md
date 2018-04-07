@@ -68,7 +68,7 @@ Timespan applies during the morning and evening rush hours.
 Timespan in effect only during a snow emergency
 ```
 {
-  designated_period {
+  designated_period: {
     name: "Snow Emergency"
     apply: "only_during"
   }
@@ -94,7 +94,7 @@ Timespan applies Monday through Saturday between 8am and 8pm, except holidays.
 ```
 
 ### Temporary construction permit
-Timespan applies during designated construction hours (7am until 7pm) for the days during which the permit is valid (August 2nd, 2018 through August, 5th 2018)
+Timespan applies during designated construction hours (7am until 7pm) for the days during which the permit is valid (August 2nd, 2018 through August 5th, 2018)
 ```
 {
   time_of_day: {
