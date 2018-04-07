@@ -1,7 +1,7 @@
 # What is CurbSpec?
 CurbSpec is a universal data standard for describing urban curb regulations. It exists to help government effectively manage and regulate the curb and to support public and private users of city streets.
 
-# CurbSpec Design Principles 
+# Design Principles 
 1. ***Machine-readable:*** From navigation apps to connected cars, urban mobility is increasingly digital. CurbSpec allows computers to understand the curb, whether that's answering real-time questions like "where's the nearest place to drop off a passenger?" or modeling parking allocation scenarios for an entire neighborhood. 
 
 1. ***Human-readable:*** People manage the curb, people use the curb, and so people must be able to work with CurbSpec without an giant learning curve. CurbSpec is written so that humans with basic technical training can read and write it. 
