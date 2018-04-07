@@ -8,7 +8,7 @@ CurbSpec is a data standard for describing urban curb regulations. It exists to 
 
 1. ***Reversible:*** Most curb management is not digitized today and this won't change overnight. To ease this transition, it must be possible to take existing signs and translate them into CurbSpec, and to use CurbSpec to generate a hypothetical physical signage plan.
 
-1. ***Adaptable:*** No two cities manage their curb in exactly the same way. CurbSpec is built to flexibly support the variety types of regulations and management practices in use today.
+1. ***Adaptable:*** No two cities manage their curb in exactly the same way. CurbSpec is built to flexibly support the many types of regulations and management practices in use today.
 
 1. ***Future-friendly:*** How we use the curb is changing. Cities are adjusting parking prices based on demand, new transportation services are arriving on our streets, and vehicles without humans behind the wheel will one day deliver people and goods to the curb. CurbSpec exists to help make these futures a reality and will grow and adapt as urban mobility evolves.
 
