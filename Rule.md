@@ -4,10 +4,51 @@ While [[Regulations|Regulation]] define the __when__ of curb use, a Rule defines
 If a Rule does not specify a `who` field, it will be assumed to apply to all curb users. A given [[Regulation]] can have multiple Rules associated with it, but only one of those Rules can have an empty `who`. When evaluating what Rule applies to a specific [[UserClass]], the Rule without a `who` will be considered the default if no other rules match the [[UserClass]
 
 # Definition
-| field name | format  | description | example | 
+| field | format  | description | example | 
 | :--- | :--- | :--- | :--- |
 | rule | `string` | The primary rule that this regulation is applying. Should be broadly defined and not include details about time or user-specific restrictions. | `Parking` or `No Stopping` or `Taxi Stand` |
 | reason | `string` | An optional human-readable explanation that adds context to the rule | `Street Cleaning` or `Construction Zone` |
 | who | `object` | A [[UserClass]] object that defines _who_ the regulation applies to. If not specified, regulation will be assumed to apply to all users. | |
 | time_limit | `object`  | A [[TimeLimit]] object that defines the length of time the curb may be used under this rule | | 
 | payment | `object` | A [[Payment]] object that defines costs associated with the use of the curb under this rule | |
+
+# Examples
+
+### Simple rule
+Defines a No Stopping rule that applies to all road users.
+```
+{
+  rule: "No Stopping"
+}
+```
+
+### Resident parking
+Defines a rule to allow people with a Zone 4 Resident Parking Permit to park.
+```
+{
+  rule: "Parking",
+  reason: "Resident Permit Parking"
+  who: [
+    { [UserClass]
+      name: "Resident Permit",
+      subclass: "Zone 4"
+    }
+  ]
+}
+```
+
+### Time-limited handicap space
+Allows parking for handicap users with a 3 hour time limit.
+```
+{
+  rule: "Parking",
+  who: [ 
+    { [UserClass]
+      name: "Handicap"
+    }
+  ],
+  time_limit: { [TimeLimit]
+    minutes: 180
+  } 
+}
+```
