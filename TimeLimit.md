@@ -20,7 +20,7 @@ Defines a 30 minute time limit.
 ```
 
 ### Complex limit
-Defines a two hour time limit between 9am and 6pm Monday through Friday. The limit would not apply at other times.
+Defines a two hour time limit between 9am and 6pm Monday through Friday. 
 ```
 {
   minutes: 120,
