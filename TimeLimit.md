@@ -7,7 +7,7 @@ A TimeLimit is typically used to define the amount of time a user is allowed to 
 | field name | format  | description | example | 
 | :--- | :--- | :--- | :--- |
 | minutes | `int` | The amount of time (in minutes) that a user is allowed to stay at the location  | `120` |
-| applies | `object` | An optional [[TimeSpan]] object that determines when the limit applies | |
+| when | `object` | An optional [[TimeSpan]] object that determines when the limit applies | |
 
 # Examples
 
@@ -24,7 +24,7 @@ Defines a two hour time limit between 9am and 6pm Monday through Friday.
 ```
 {
   minutes: 120,
-  applies: [TimeSpan] {
+  when: [TimeSpan] {
     days_of_week: {
       days: ["Mo", "Tu", "We", "Th", "Fr"]
     },
