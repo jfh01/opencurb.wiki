@@ -14,9 +14,8 @@ For any particular combination of _who_, _what_, _when_, and _priority_, there s
 # Definition
 | field name | format  | description | example | 
 | :--- | :--- | :--- | :--- |
-| regulation_detail | `object` | Defines the _what_ of a regulation. Can be either prohibitive (e.g. "No Parking") or permissive ("Loading Zone") | |
-| regulation_detail.type | `enum` | One of the [[regulation types]] | `No Parking` or `No Stopping` |
-| regulation_detail.reason | `string` | An optional human-readable explanation that adds context to the regulation | `Street Cleaning` or `Construction Vehicles Only` |
+| rule | `string` | The primary rule that this regulation is applying. Should be broadly defined and not include details about time or user-specific restrictions. | `Parking` or `No Stopping` or `Taxi Stand` |
+| reason | `string` | An optional human-readable explanation that adds context to the rule | `Street Cleaning` or `Construction Zone` |
 | who | `object` | A [[User]] object that defines _who_ the regulation applies to. If not specified, regulation will be assumed to apply to all users. | |
 | when | `object` | A [[Timespan]] object that determines _when_ the regulation applies ||
 | priority | `int` (values: `1-4`) | Determines when this regulation should supersede or be superseded per the list of [[regulation priorities]] | |
