@@ -6,7 +6,7 @@ A UserClass can define a type of vehicle, permit, or service for which a [[Rule]
 # Definition
 | field | format  | description | example | 
 | :--- | :--- | :--- | :--- |
-| name | `string` | The name of a user class | `Resident Permit` or `Rideshare` or `Food Truck` |
+| name | `string` | The name of a user class | `Resident Permit` or `Ride Share` or `Food Truck` |
 | subclass | `string` | An optional secondary identifier for a class of user. Useful for subdividing permit holders by zone or other designation | `Zone 4` |
 
 # Examples
