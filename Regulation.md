@@ -7,7 +7,7 @@ Conceptually a regulation has three parts:
 * _**rules**:_ One or more [[Rules|Rule]] that may be applied when the regulation is in effect
 * _**[[priority|Regulation priorities]]**:_ How should this regulation supersede or be superseded by others
 
-Conceptually, [[Rules]] have two parts:
+Conceptually, [[Rules|Rule]] have two parts:
 
 * _**who**:_ To whom does the regulation apply
 * _**what**:_ What use policies applies when the rule is in effect 
