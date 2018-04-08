@@ -1,7 +1,7 @@
 # General
-A regulation defines what is allowed or prohibited at a section of curb during a particular [[TimeSpan]]. A given regulation has one more [[Rules|Rule]] which may apply to different road users ([[UserClasses|UserClass]]).
+A Regulation defines what is allowed or prohibited at a section of curb during a particular [[TimeSpan]]. A given Regulation has one more [[Rules|Rule]] which may apply to different road users ([[UserClasses|UserClass]]).
 
-It is possible to fully resolve all the applicable regulations at a given location to determine whether a given use scenario is allowed by a particular user at a particular time. It is also possible to programmatically identify locations with conflicting or ambiguous regulations.
+It is possible to fully resolve all the applicable regulations at a given location to determine what [[Rule]] applies to a particular user at a particular time. It is also possible to programmatically identify locations with conflicting or ambiguous regulations.
 
 Conceptually a regulation has three parts:
 
@@ -15,7 +15,7 @@ Rules have three parts:
 * _**what**:_ What rule applies 
 * _**conditions** (optional):_ Other policies that impact the curb use
 
-Once a full stack of prioritized regulations is resolved, there should be only a single applicable [[Rule]] at a given location on the curb for any particular combination of _who_ and _when_.
+Once a full set of prioritized regulations is resolved, there should be only a single applicable [[Rule]] at a given location on the curb for any particular combination of _who_ and _when_. In some cases, there will be no applicable [[Rule]].
 
 # Definition
 | field name | format  | description |
