@@ -10,7 +10,7 @@ If a Rule does not specify a `who` field, it will be assumed to apply to all cur
 | reason | `string` | An optional human-readable explanation that adds context to the rule | `Street Cleaning` or `Construction Zone` |
 | who | `object` | A [[UserClass]] object that defines _who_ the regulation applies to. If not specified, regulation will be assumed to apply to all users. | |
 | time_limit | `integer`  | Defines the length of time (in minutes) the curb may be used under this rule | | 
-| payment | `enum` (`yes` or `no`) | Indicates whether payment is required [FUTURE: extend CurbSpec to define payment rules/amounts]  | |
+| payment | `string` (values: `yes` or `no`) | Indicates whether payment is required [FUTURE: extend CurbSpec to define payment rules/amounts]  | |
 
 # Examples
 
