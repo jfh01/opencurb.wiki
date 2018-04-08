@@ -44,7 +44,7 @@ Allows parking for handicap users with a 3 hour time limit.
   rule: "Parking",
   who: [ 
     { [UserClass]
-      name: "Handicap"
+      class: "Handicap"
     }
   ],
   time_limit: { [TimeLimit]
