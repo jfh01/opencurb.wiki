@@ -1,5 +1,5 @@
 # General
-While [[Regulations|Regulation]] define the __when__ of curb use, a Rule defines the __who__ and the __what__. Rules can also specify other conditions (such as required payment or time limits) that impact the use of the curb.
+While [[Regulations|Regulation]] define the _when_ of curb use, a Rule defines the _who_, _what_, and _why_. Rules can also specify other conditions (such as required payment or time limits) that impact the use of the curb.
 
 If a Rule does not specify a `who` field, it will be assumed to apply to all curb users. A given [[Regulation]] can have multiple Rules associated with it, but only one of those Rules can have an empty `who`. When evaluating what Rule applies to a specific [[UserClass]], the Rule without a `who` will be considered the default if no other rules apply to the user.
 
@@ -9,8 +9,8 @@ A rule may be written as a prohibition (e.g. "No Parking") or as an authorizatio
 | field | format  | description | example | 
 | :--- | :--- | :--- | :--- |
 | rule | `string` | Indicates _what_ is being allowed or prohibited by the rule. Should be broadly defined and not include details about time or user-specific restrictions. | `Parking` or `No Stopping` or `Taxi Stand` |
-| reason | `string` | An optional human-readable explanation that adds context to the rule (e.g. the __why__). | `Street Cleaning` or `Construction Zone` |
-| who | `object` | A [[UserClass]] object that defines _who_ the regulation applies to. If not specified, regulation will be assumed to apply to all users. | |
+| reason | `string` | An optional human-readable explanation that adds context to the rule (e.g. the _why_). | `Street Cleaning` or `Construction Zone` |
+| who | `object` | A [[UserClass]] object that defines _who_ the rule applies to. If not specified, rule will be assumed to apply to all users. | |
 | time_limit | `integer`  | Defines the length of time (in minutes) the curb may be used under this rule | | 
 | payment | `string` (values: `yes` or `no`) | Indicates whether payment is required [FUTURE: extend CurbSpec to define payment rules/amounts]  | |
 
