@@ -8,11 +8,11 @@ Priorities also avoid the need to define the regulations for each span of curb i
 # Priority levels
 CurbSpec defines four priority levels for regulations. When multiple regulations apply at a location, lower numbered regulations supersede higher numbers.
 
-[SHOULD THIS BE MORE FLEXIBLE? E.G. 1-100?]
-
 | Level | Name | Description | 
 | :--- | :--- | :--- |
 | **1** | Critical | A regulation with critical public safety implications (e.g. crosswalk, fire hydrant, emergency vehicle access
 | **2** | Urgent | Supports urgent right-of-way management needs (e.g. snow emergency, parade route, construction permit)
 | **3** | Priority | A regulation that supersedes normal allowed uses (e.g. street cleaning, rush hour restrictions) |
 | **4** | Normal | Everything else | 
+
+[SHOULD THIS BE MORE FLEXIBLE? E.G. 1-100?]
