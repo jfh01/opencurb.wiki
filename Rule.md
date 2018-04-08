@@ -8,8 +8,8 @@ A rule may be written as a prohibition (e.g. "No Parking") or as an authorizatio
 # Definition
 | field | format  | description | example | 
 | :--- | :--- | :--- | :--- |
-| rule | `string` | The primary rule that this regulation is applying. Should be broadly defined and not include details about time or user-specific restrictions. | `Parking` or `No Stopping` or `Taxi Stand` |
-| reason | `string` | An optional human-readable explanation that adds context to the rule | `Street Cleaning` or `Construction Zone` |
+| rule | `string` | Indicates _what_ is being allowed or prohibited by the rule. Should be broadly defined and not include details about time or user-specific restrictions. | `Parking` or `No Stopping` or `Taxi Stand` |
+| reason | `string` | An optional human-readable explanation that adds context to the rule (e.g. the __why__). | `Street Cleaning` or `Construction Zone` |
 | who | `object` | A [[UserClass]] object that defines _who_ the regulation applies to. If not specified, regulation will be assumed to apply to all users. | |
 | time_limit | `integer`  | Defines the length of time (in minutes) the curb may be used under this rule | | 
 | payment | `string` (values: `yes` or `no`) | Indicates whether payment is required [FUTURE: extend CurbSpec to define payment rules/amounts]  | |
