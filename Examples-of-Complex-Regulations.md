@@ -70,7 +70,7 @@ Between December 1st and April 1st of each year, no one may park between 3am and
   priority: 3,
   when: {
     effective_dates: {from: "1201", until: "0401"},
-    time_of_day: {from:"0300", until: "0700"
+    time_of_day: {from:"0300", until: "0700"}
   }
 }
 ```
