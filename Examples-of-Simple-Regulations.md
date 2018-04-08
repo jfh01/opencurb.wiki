@@ -129,7 +129,14 @@ Parking is limited to one hour between 8am and 7pm Monday through Saturday.
  
 ```
 {  
-  rule: "Parking",
+  rules: [
+    { 
+      rule: "Parking",
+      time_limit: {
+        minutes: 60
+      }
+    }
+  ],
   priority: 4,
   when: {
     days_of_week: {
@@ -139,9 +146,6 @@ Parking is limited to one hour between 8am and 7pm Monday through Saturday.
       from: "0800",
       until: "1900"
     }
-  },
-  time_limit: {
-    minutes: 60
   }
 }
 ```
