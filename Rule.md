@@ -1,7 +1,7 @@
 # General
 While [[Regulations|Regulation]] define the __when__ of curb use, a Rule defines the __who__ and the __what__. Rules can also specify other conditions (such as required payment or time limits) that impact the use of the curb.
 
-If a Rule does not specify a `who` field, it will be assumed to apply to all curb users. A given [[Regulation]] can have multiple Rules associated with it, but only one of those Rules can have an empty `who`. When evaluating what Rule applies to a specific [[UserClass]], the Rule without a `who` will be considered the default if no other rules match the [[UserClass]
+If a Rule does not specify a `who` field, it will be assumed to apply to all curb users. A given [[Regulation]] can have multiple Rules associated with it, but only one of those Rules can have an empty `who`. When evaluating what Rule applies to a specific [[UserClass]], the Rule without a `who` will be considered the default if no other rules match the [[UserClass]].
 
 # Definition
 | field | format  | description | example | 
