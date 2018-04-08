@@ -9,10 +9,9 @@ No Stopping is allowed by anyone at any time.
 ### **CurbSpec**
 ```
 {
-  rules: [
-    { 
-      rule: "No Stopping"
-    },
+  rules: { 
+    rule: "No Stopping"
+  },
   priority: 4
 }
 ```
@@ -28,12 +27,10 @@ No one may park during snow emergencies.
  
 ```
 { 
-  rules: [ 
-    {
-      rule: "No Parking",
-      reason: "Snow Emergency Route"
-    }
-  ]
+  rules: {
+    rule: "No Parking",
+    reason: "Snow Emergency Route"
+  },
   priority: 2,
   when: {
     designated_period: {
@@ -73,9 +70,7 @@ All vehicles except permitted construction vehicles are prohibited from standing
       from: "20180409",
       until: "20180409"
     },
-    time_of_day: {
-      [from: "0700", until: "1600"]
-    }
+    time_of_day: {from: "0700", until: "1600"}
   }
 }
 ```
@@ -126,21 +121,17 @@ Parking is limited to two hours between 8am and 8pm Monday through Saturday. Pay
  
 ```
 {  
-  rules: [
-    { 
-      rule: "Parking",
-      time_limit: 120,
-      payment: "yes"
-    }
-  ],
+  rules: { 
+    rule: "Parking",
+    time_limit: 120,
+    payment: "yes"
+  }, 
   priority: 4,
   when: {
     days_of_week: {
       days: ["Mo", "Tu", "We", "Th", "Fr", "Sa"]
     },
-    time_of_day: [
-      {from: "0800", until: "2000"}
-    ]
+    time_of_day: {from: "0800", until: "2000"}
   }
 }
 ```
@@ -156,17 +147,13 @@ No parking allowed between 6am and 8am on the 2nd and 4th Wednesday of each mont
  
 ```
 { 
-  rules: [ 
-    {
-      rule: "No Parking",
-      reason: "Street Cleaning"
-    }
-  ]
+  rules: { 
+    rule: "No Parking",
+    reason: "Street Cleaning"
+  }
   priority: 3,
   when: {
-    time_of_day: {
-      [from: "0600", until: "0800"]
-    },
+    time_of_day: {from: "0600", until: "0800"},
     days_of_week: {
       days: ["We"],
       occurrence_in_month: ["2nd", "4th"]
@@ -191,32 +178,24 @@ No parking between 2am and 6am on the odd side of the street on odd days and the
 ```
 // this regulation applied to odd side locations
 { 
-  rules: [ 
-    {
-      rule: "No Parking",
-    }
-  ],
+  rules: { 
+    rule: "No Parking",
+  },
   priority: 3,
   when: {
-    time_of_day: [
-      {from: "0200", until: "0600"}
-    ],
+    time_of_day: {from: "0200", until: "0600"},
     days_of_month: "odd"
   }
 }
 
 // this regulation applied to even side locations
 { 
-  rules: [ 
-    {
-      rule: "No Parking",
-    }
-  ],
+  rules: { 
+    rule: "No Parking",
+  },
   priority: 3,
   when: {
-    time_of_day: [
-      {from: "0200", until: "0600"}
-    ],
+    time_of_day: {from: "0200", until: "0600"},
     days_of_month: "even"
   }
 }
@@ -233,14 +212,12 @@ No parking by Kardashians at any time.
  
 ```
 {
-  rules: [
-    {
-      rule: "No Parking",
-      who: {
-        class: "Kardashian"
-      }
+  rules: {
+    rule: "No Parking",
+    who: {
+      class: "Kardashian"
     }
-  ],
+  },
   priority: 2
 }
 ```
