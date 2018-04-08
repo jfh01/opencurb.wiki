@@ -13,7 +13,7 @@ Vehicles displaying an 'F' or 'N' parking permit may park at any time without ti
     days_of_week: {
       days: ["Mo", "Tu", "We", "Th", "Fr"]
     },
-    times_of_day: [
+    time_of_day: [
       {from: "0900", until: "1800"}
     ]
   },
@@ -54,7 +54,7 @@ No vehicles may park between 6pm and 8am daily due to overnight parking restrict
 ```
 { // overnight parking regulation
   when: {
-    times_of_day: [
+    time_of_day: [
       {from: "0000", until: "0800"},
       {from: "1800", until: "0000"}
     ]
@@ -73,7 +73,7 @@ No vehicles may park between 6pm and 8am daily due to overnight parking restrict
     days_of_week: {
       days: ["We"]
     },
-    times_of_day: [
+    time_of_day: [
       {from: "1300", until: "1500"}
     ]
   },
@@ -88,7 +88,7 @@ No vehicles may park between 6pm and 8am daily due to overnight parking restrict
 
 { // allowed daytime parking regulation
   when: {
-    times_of_day: [
+    time_of_day: [
       {from: "0800", until: "1800"}
     ]
   },
@@ -108,5 +108,105 @@ No vehicles may park between 6pm and 8am daily due to overnight parking restrict
   ],
   priority: 4
 }
+```
+
+# Complex time and user dependent regulations
+No vehicles may stop between 3:30pm and 6:30pm Monday through Friday. Truck loading zone only between 6am and 10am Monday through Friday with a one hour limit. Two hour parking allowed between 10am and 3:30pm Monday through Friday, 6:30pm and 10pm Monday through Friday, and 8am to 10pm Saturday and Sunday.
+
+### **Sign**
+
+<img src="http://www.tiredofparkingtickets.com/community/philadelphia/images/Philly_comp-sign2.jpg" width="300">
+
+### **CurbSpec**
+ 
+```
+// rush hour no stopping regulation
+{ 
+  when: {
+    days_of_week: {
+      days: ["Mo", "Tu", "We", "Th", "Fr"]
+    },
+    time_of_day: [
+      {from: "1530", until: "1830"}
+    ]
+  },
+  rules: [
+    {
+      rule: "No Stopping"
+    }
+  ],
+  priority: 3
+}
+
+// truck loading regulation
+{ 
+  when: {
+    days_of_week: {
+      days: ["Mo", "Tu", "We", "Th", "Fr"]
+    },
+    times_of_day: [
+      {from: "0600", until: "1000"}
+    ]
+  },
+  rules: [
+    { // rule applies to trucks
+      rule: "Loading Zone",
+      who: {
+        class: "truck"
+      },
+      time_limit: {
+        minutes: 60
+      }
+    },
+    { // rule applies to everyone else
+      rule: "No Parking"
+      reason: "Truck loading only" 
+    }
+  ],
+  priority: 4
+}   
+
+// weekday allowed daytime parking regulation
+{ 
+  when: {
+    days_of_week: {
+      days: ["Mo", "Tu", "We", "Th", "Fr"]
+    },
+    times_of_day: [
+      {from: "1000", until: "1530"},
+      {from: "1830", until: "2200"},
+    ]
+  },
+  rules: [
+    { 
+      rule: "Parking",
+      time_limit: {
+        minutes: 120
+      }
+    }
+  ],
+  priority: 4
+}   
+
+// weekend allowed daytime parking regulation
+{ 
+  when: {
+    days_of_week: {
+      days: ["Sa", "Su"]
+    },
+    times_of_day: [
+      {from: "0800", until: "2200"}
+    ]
+  },
+  rules: [
+    { 
+      rule: "Parking",
+      time_limit: {
+        minutes: 120
+      }
+    }
+  ],
+  priority: 4
+}   
 ```
 
