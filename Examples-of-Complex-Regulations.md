@@ -1,5 +1,5 @@
 # Time limited parking with resident exemption
-Vehicles displaying an 'F' or 'N' parking permit may park at any time without time restriction. Vehicles without an 'F' or 'N' permit are limited to two hours of parking between 9am and 6pm.
+Vehicles displaying an 'F' or 'N' parking permit may park at any time without time restriction. Vehicles without an 'F' or 'N' permit are limited to two hours of parking between 9am and 6pm Monday through Friday.
 
 ### **Sign**
 
@@ -11,7 +11,7 @@ Vehicles displaying an 'F' or 'N' parking permit may park at any time without ti
 {
   when: {
     days_of_week: {
-      days: ["Mo", "Tu", "We", "Th", "Fr", "Sa"]
+      days: ["Mo", "Tu", "We", "Th", "Fr"]
     },
     times_of_day: [
       {from: "0900", until: "1800"}
