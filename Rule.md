@@ -27,7 +27,7 @@ Defines a rule to allow people with a Zone 4 Resident Parking Permit to park.
 ```
 {
   rule: "Parking",
-  reason: "Resident Permit Parking"
+  reason: "Resident Only Parking"
   who: {
     class: "Resident Permit",
     subclass: "Zone 4"
