@@ -31,7 +31,7 @@ This regulation defines a No Parking rule during snow emergencies.
 { 
   rules: [ 
     {
-      rule: "No Parking",
+      rule: "No Parking"
     }
   ]
   priority: 2,
