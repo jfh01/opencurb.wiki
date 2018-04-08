@@ -84,7 +84,7 @@ All vehicles except permitted construction vehicles are prohibited from standing
 
 
 # Resident parking
-This regulation applies on Monday through Saturday, except holidays. The first rule allows parking by permit holders. The second rule disallows parking by everyone else. 
+Parking allowed only for resident permit holders Monday through Saturday, except holidays.
 
 ### **Sign**
 
@@ -148,6 +148,41 @@ Parking is limited to one hour between 8am and 7pm Monday through Saturday.
   }
 }
 ```
+
+# Street cleaning with complex schedule
+No parking allowed between 6am and 8am on the 2nd and 4th Wednesday of each month between April 1st and November 30th of every year.
+
+### **Sign**
+
+<img src="http://www.bostonstreetcleaning.com/images/boston_850.jpg" width="350">
+
+### **CurbSpec**
+ 
+```
+{ 
+  rules: [ 
+    {
+      rule: "No Parking",
+      reason: "Street Cleaning"
+    }
+  ]
+  priority: 3,
+  when: {
+    time_of_day: {
+      [from: "0600", until: "0800"]
+    },
+    days_of_week: {
+      days: ["We"],
+      occurrence_in_month: ["2nd", "4th"]
+    },
+    effective_period: {
+      from: "0401",
+      until: "1130
+    }
+  }
+}
+```
+
 # Odd/even parking restrictions
 No parking between 2am and 6am on the odd side of the street on odd days and the even side of the street on even days.
 
@@ -190,4 +225,3 @@ No parking between 2am and 6am on the odd side of the street on odd days and the
   }
 }
 ```
-
