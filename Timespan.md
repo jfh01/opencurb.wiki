@@ -1,6 +1,6 @@
 # General
 
-A Timespan object defines a contiguous or non-contiguous period of time. It is used to specify when a [[Regulation]] applies. It supports variety of different ways to define time periods, simple and complex.
+A Timespan object defines a contiguous or non-contiguous period of time. It is used to specify when a [[Regulation]] applies. It supports variety of different concepts for expressing time which may be combined together.
 
 Some of the concepts supported by Timespan:
 
@@ -30,6 +30,8 @@ Some of the concepts supported by Timespan:
 | designated_period | object | An arbitrary, externally-defined named period of time. Timespan can be defined to only apply during a designated period or at all times except during a designated period. | |
 | designated_period.name | string | The name of designated period. | `Snow Emergency` or `Holidays` |
 | designated_period.apply | string (`only_during` or `except_during`) | Will the designated period be excluded from the timespan or will the timespan only apply during the period. | Except Holidays: `except_during` or  During Snow Emergency: `only_during` |
+
+When multiple "clauses" are combined in a single Timespan, a logical **AND** operation is applied. For example, a Timespan that includes Wednesdays and the period of February 1st through April 30th specifies all Wednesdays between February 1st and April 30th. It does not specify all Wednesdays during the year AND all days between February 1st and April 30th (the equivalent of a logical **OR** operation).
 
 # Examples
 
