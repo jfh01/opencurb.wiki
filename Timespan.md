@@ -8,7 +8,7 @@ Some of the concepts supported by Timespan:
 | :--- | :--- | :--- |
 | *time of day* | A span of time during a day | `between 7am and 9:30am` |
 | *day of week* | Specific days of the week | `Monday` or `Weekdays` |
-| *day of month* | Specific days each month | `Last day of the month` or `odd numbered days` |
+| *day of month* | Specific days each month | `15th day of month` or `last day of the month` or `odd numbered days` |
 | *selected day of week* | Certain days of the week within each month | `1st and 3rd Friday of the month` or `odd-numbered Thursdays` |
 | *fixed date ranges* | Specific date ranges | `August 2nd, 2018 through August 5th, 2018` |
 | *annual date ranges* | Date ranges that apply every year | `April 1st through November 30th` |
