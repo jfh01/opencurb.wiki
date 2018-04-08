@@ -17,7 +17,7 @@ Some of the concepts supported by Timespan:
 # Definition
 | field name | format  | description | example | 
 | :--- | :--- | :--- | :--- |
-| effective_dates | `object` or `array` | Specific dates range (or multiple date ranges) that define a fixed span of time or an annual period | |
+| effective_dates | `object` or `array` | Specific date range (or multiple date ranges) that define a fixed span of time or an annual period | |
 | effective_dates.from | `string` (`MMDD` or `YYYYMMDD`) | The beginning date of a time period. This is either a full date or a month and day that will define the timespan on an annual basis | `20180802` or `0401` |
 | effective_dates.until | `string` (`MMDD` or `YYYYMMDD`) | The ending date of a time period. This is either a full date or a month and day that will define the timespan on an annual basis | `20180805` or `1130` | 
 | days_of_week | `object` | Determines which days of the week will be included in a timespan. 
