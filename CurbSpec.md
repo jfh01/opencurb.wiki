@@ -18,10 +18,10 @@ CurbSpec is a common language on which many things can be built, including rules
 | Object | Description |
 | :--- | :--- | 
 | ***[[Location]]*** | Specifies one or more sections of curb using a linear referencing model |
-| ***[[Regulation]]*** | A [[Location]] may have one or more regulations that determine what is allowed or forbidden during a particular [[Timespan]]|
+| ***[[Regulation]]*** | A [[Location]] may have one or more regulations that determine what is allowed or forbidden during a particular period of time |
 | ***[[Rule]]*** | A [[Regulation]] may have one or more rules that define what particular curb users can and cannot do when the [[Regulation]] is in effect | 
-| ***[[Timespan]]*** | Defines when a [[Regulation]] is in effect. |
-| ***[[UserClass]]*** | Defines a category of road user. Can be used to denote permit holders, vehicle types, or vehicle function. |
+| ***[[Timespan]]*** | Defines the time period when a [[Regulation]] is in effect. |
+| ***[[UserClass]]*** | Defines a category of curb user. Can be used to denote permit holders, vehicle types, or vehicle function. |
 
 # Examples
 The pages below show real world curb regulations translated into CurbSpec.
