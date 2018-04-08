@@ -31,7 +31,8 @@ Any vehicle may park at this location, but vehicles without an 'F' or 'N' permit
         class: "Resident Permit"
         subclass: "Zone N"
       }
-    },    { // this rule applies to everyone else
+    },
+    { // this rule applies to everyone else
       rule: "Parking",
       time_limit: {
         minutes: 120
