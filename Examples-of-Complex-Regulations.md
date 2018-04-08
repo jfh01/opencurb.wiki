@@ -39,12 +39,12 @@ Any vehicle may park at this location, but vehicles without an 'F' or 'N' permit
 }
 ```
 
-# Fixed and variable snow removal
+# No parking for snow removal (fixed and variable times) 
 Between December 1st and April 1st of each year, no one may park between 3am and 7am to facilitate snow removal. Parking is also prohibited when there is more than 2" of snow regardless of the time or date.
 
 ### **Sign**
 
-<img src="https://i1.wp.com/blog.spothero.com/wp-content/uploads/2015/12/Chicago-Winter-Overnight-Parking-Ban-Sign.jpg" width="200">
+<img src="https://i1.wp.com/blog.spothero.com/wp-content/uploads/2015/12/Chicago-Winter-Overnight-Parking-Ban-Sign.jpg" width="300">
 
 ### **CurbSpec**
  
