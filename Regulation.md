@@ -15,7 +15,7 @@ Rules have three parts:
 * _**what**:_ What rule applies 
 * _**conditions** (optional):_ Other policies that impact the curb use
 
-Once a full stack of regulations is resolved, there should be only a single applicable [[Rule]] at a given location on the curb for any particular combination of _who_ and _when_.
+Once a full stack of prioritized regulations is resolved, there should be only a single applicable [[Rule]] at a given location on the curb for any particular combination of _who_ and _when_.
 
 # Definition
 | field name | format  | description | example | 
