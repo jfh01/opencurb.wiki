@@ -23,6 +23,7 @@ CurbSpec is a data standard for describing urban curb regulations. It exists to 
 
 # Examples
 The pages below show real world curb regulations translated into CurbSpec.
+
 | | |
 | :---- | :---- |
 | [[Examples of Simple Regulations]] | Simple regulatory scenarios typically involving one or two basic rules  |
