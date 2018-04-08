@@ -17,14 +17,14 @@ Some of the concepts supported by Timespan:
 # Definition
 | field name | format  | description | example | 
 | :--- | :--- | :--- | :--- |
-| effective_dates | `object` | A specific range of dates that define a span of time or a range of dates that will occur every year | |
+| effective_dates | `object` or `array` | Specific dates range (or multiple date ranges) that define a fixed span of time or an annual period | |
 | effective_dates.from | `string` (`MMDD` or `YYYYMMDD`) | The beginning date of a time period. This is either a full date or a month and day that will define the timespan on an annual basis | `20180802` or `0401` |
 | effective_dates.until | `string` (`MMDD` or `YYYYMMDD`) | The ending date of a time period. This is either a full date or a month and day that will define the timespan on an annual basis | `20180805` or `1130` | 
 | days_of_week | `object` | Determines which days of the week will be included in a timespan. 
 | days_of_week.days | `enum` (values: `Mo Tu We Th Fr Sa Su`) | List of days to include in the timespan | To specify weekdays: `["Mo", "Tu", "We", "Th", "Fr"]` |
 | days_of_week.occurrence_in_month | `enum` (values: `1st 2nd 3rd 4th 5th last`) | Modifier to indicate which occurrences of the specified days within the month to include in the timespan | `["1st", "3rd"]` |
-| days_of_month | `enum` (values: `1-31`, `last`, `odd`, `even`) | Specify specific days during the month to include in the timespan | To specify the 14th and last day of the month `["14", "last"] |
-| time_of_day | `object` or `array` | Specific a time range during the day (or multiple time ranges) | |
+| days_of_month | `enum` (values: `1-31`, `last`, `odd`, `even`) | Specify specific days during the month to include in the timespan | To specify the 14th and last day of the month `["14", "last"]` |
+| time_of_day | `object` or `array` | Specific time range during the day (or multiple time ranges) | |
 | time_of_day.from | string (`HHMM`) | The beginning time (24H) of the time range | `0700` | 
 | time_of_day.until | string (`HHMM`) | The ending time (24H) of the time range | `0930` | 
 | designated_period | object | An arbitrary, externally-defined named period of time. Timespan can be defined to only apply during a designated period or at all times except during a designated period. | |
