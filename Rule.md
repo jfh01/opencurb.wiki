@@ -8,7 +8,7 @@ A rule may be written as a prohibition (e.g. "No Parking") or as an authorizatio
 # Definition
 | field | format  | description | example | 
 | :--- | :--- | :--- | :--- |
-| rule | `string` | Indicates _what_ is being allowed or prohibited by the rule. Should be broadly defined and not include details about time or user-specific restrictions. | `Parking` or `No Stopping` or `Taxi Stand` |
+| rule | `string` | Indicates _what_ is being allowed or prohibited by the rule. This is the primary use policy and should not include details about time or user-specific restrictions. | `Parking` or `No Stopping` or `Taxi Stand` |
 | reason | `string` | An optional human-readable explanation that adds context to the rule (e.g. the _why_). | `Street Cleaning` or `Construction Zone` |
 | who | `object` | A [[UserClass]] object that defines _who_ the rule applies to. If not specified, rule will be assumed to apply to all users. | |
 | time_limit | `integer`  | Defines the length of time (in minutes) the curb may be used under this rule | `120` (2 hours) | 
