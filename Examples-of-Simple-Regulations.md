@@ -1,4 +1,4 @@
-# No Stopping 
+# No stopping 
 
 No Stopping is allowed by anyone at any time.
 
@@ -79,9 +79,6 @@ All vehicles except permitted construction vehicles are prohibited from standing
   }
 }
 ```
-
-
-
 
 # Resident parking
 Parking allowed only for resident permit holders Monday through Saturday, except holidays.
@@ -221,5 +218,28 @@ No parking between 2am and 6am on the odd side of the street on odd days and the
     ],
     days_of_month: "even"
   }
+}
+```
+
+# Prohibit specific users
+No parking by Kardashians.
+
+### **Sign**
+
+<img src="http://ichef.bbci.co.uk/news/976/mcs/media/images/82191000/jpg/_82191363_pj_no_kardashain_parking_signs-206-1.jpg" width="200">
+
+### **CurbSpec**
+ 
+```
+{
+  rules: [
+    {
+      rule: "No Parking",
+      who: {
+        class: "Kardashian"
+      }
+    }
+  ],
+  priority: 2
 }
 ```
