@@ -107,6 +107,64 @@ No vehicles may park between 6pm and 8am daily due to overnight parking restrict
 }
 ```
 
+# Dual allowed use and rush hour parking restriction
+No vehicles may stop between 7am and 9:30am or between 4pm and 6:30pm Monday through Friday. From 9:30am to 4pm and from 6:30pm to 7:30pm Monday through Friday may be used as 2 hour parking for vehicles with a handicap placard or as a 15 minute loading zone for all others.
+
+### **Sign**
+
+<img src="http://c8.alamy.com/comp/GKND8P/parking-sign-in-melbourne-australia-GKND8P.jpg" width="350">
+
+### **CurbSpec**
+ 
+```
+// rush hour no stopping regulation
+{ 
+  when: {
+    days_of_week: {
+      days: ["Mo", "Tu", "We", "Th", "Fr"]
+    },
+    time_of_day: [
+      {from: "0700", until: "0930"}
+      {from: "1600", until: "1830"}
+    ]
+  },
+  rules: [
+    {
+      rule: "No Stopping"
+    }
+  ],
+  priority: 3
+}
+
+// combination load zone / handicap parking regulation
+{ 
+  when: {
+    days_of_week: {
+      days: ["Mo", "Tu", "We", "Th", "Fr"]
+    },
+    times_of_day: [
+      {from: "0930", until: "1600"},
+      {from: "1830", until: "1930"}
+    ]
+  },
+  rules: [
+    { // rule applies to handicap placards
+      rule: "Parking",
+      who: {
+        class: "Handicap"
+      },
+      time_limit: 120
+    },
+    { // rule applies to everyone else
+      rule: "Loading Zone",
+      time_limit: 15
+    }
+  ],
+  priority: 4
+}   
+
+```
+
 # Complex time and user dependent regulations
 No vehicles may stop between 3:30pm and 6:30pm Monday through Friday. Truck loading zone only between 6am and 10am Monday through Friday with a one hour limit. Two hour parking allowed between 10am and 3:30pm Monday through Friday, 6:30pm and 10pm Monday through Friday, and 8am to 10pm Saturday and Sunday.
 
@@ -205,6 +263,6 @@ http://upload.wikimedia.org/wikipedia/commons/6/63/Hammersmith_%26_Fulham_roadsi
 
 http://shashp.com/images/ticketfree/parkingsigns.jpg
 
-http://c8.alamy.com/comp/GKND8P/parking-sign-in-melbourne-australia-GKND8P.jpg
+
 
 https://pbs.twimg.com/media/BQ845d8CQAMWaVA.jpg
