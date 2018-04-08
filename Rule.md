@@ -28,12 +28,10 @@ Defines a rule to allow people with a Zone 4 Resident Parking Permit to park.
 {
   rule: "Parking",
   reason: "Resident Permit Parking"
-  who: [
-    { [UserClass]
-      class: "Resident Permit",
-      subclass: "Zone 4"
-    }
-  ]
+  who: {
+    class: "Resident Permit",
+    subclass: "Zone 4"
+  }
 }
 ```
 
@@ -42,12 +40,10 @@ Allows parking for handicap users with a 3 hour time limit.
 ```
 {
   rule: "Parking",
-  who: [ 
-    { [UserClass]
-      class: "Handicap"
-    }
-  ],
-  time_limit: { [TimeLimit]
+  who: { 
+    class: "Handicap"
+  },
+  time_limit: {
     minutes: 180
   } 
 }
