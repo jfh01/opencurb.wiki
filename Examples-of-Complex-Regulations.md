@@ -91,7 +91,8 @@ No vehicles may park between 6pm and 8am daily due to overnight parking restrict
         class: "Resident Permit"
         subclass: "Zone 5"
       }
-    },    { // this rule applies to everyone else
+    },
+    { // this rule applies to everyone else
       rule: "Parking",
       time_limit: 120
     }
@@ -219,7 +220,8 @@ No vehicles may stop between 3:30pm and 6:30pm Monday through Friday. Truck load
   },
   rules: { 
     rule: "Parking",
-    time_limit: 120
+    time_limit: 120,
+    payment: "yes"
   },
   priority: 4
 }   
@@ -354,9 +356,88 @@ Only vehicles with a Zone F permit may park from 6:30pm to 8:00pm Monday through
 
 ```
 
+# School loading zone, time limited parking with permit exemption, and multiple no parking periods
+On school days only 5 minute passenger loading is permitted from 6:30am to 9am and from 1:30pm to 4pm. No vehicles may park between 6pm and 8am daily due to overnight parking restrictions, or between 10am and 1pm on Monday for street cleaning. Between 8am and 6pm, vehicles without a Zone 64 permit are limited to 2 hours. 
 
-http://shashp.com/images/ticketfree/parkingsigns.jpg
+_[Editor's Note: The school day regulation overlaps with both the overnight no parking and the 2 hour allowed parking regulations. To avoid ambiguity about which rule is in effect, the school day regulation is given a higher priority than the other regulations.]_
 
+### **Sign**
 
+<img src="http://shashp.com/images/ticketfree/parkingsigns.jpg" width="350">
 
-https://pbs.twimg.com/media/BQ845d8CQAMWaVA.jpg
+### **CurbSpec**
+ 
+```
+// school day loading zone regulation
+{ 
+  when: {
+    time_of_day: [
+      {from: "0630", until: "0900"},
+      {from: "1330", until: "1600"}
+    ],
+    designated_period: {
+      name: "School Days",
+      apply: "only_during"
+    }
+  },
+  rules: [
+    {
+      rule: "Passenger Loading Zone",
+      reason: "School pick up / drop off only"
+      time_limit: 5
+    }
+  ],
+  priority: 2
+}
+
+// overnight parking regulation
+{ 
+  when: {
+    time_of_day: [
+      {from: "0000", until: "0800"},
+      {from: "1800", until: "0000"}
+    ]
+  },
+  rules: {
+    rule: "No Parking"
+    reason: "Overnight parking prohibited"
+  },
+  priority: 3
+}
+
+// street cleaning regulation
+{ 
+  when: {
+    days_of_week: {
+      days: ["Mo"]
+    },
+    time_of_day: {from: "1000", until: "1300"}
+  },
+  rules: {
+    rule: "No Parking"
+    reason: "Street cleaning" 
+  },
+  priority: 3
+}   
+
+// allowed daytime parking regulation
+{ 
+  when: {
+    time_of_day: {from: "0800", until: "1800"}
+  },
+  rules: [
+    { // this rule applies to Zone 64 permits
+      rule: "Parking",
+      who: {
+        class: "Permit"
+        subclass: "Zone 64"
+      }
+    },
+    { // this rule applies to everyone else
+      rule: "Parking",
+      time_limit: 120
+    }
+  ],
+  priority: 4
+}
+```
