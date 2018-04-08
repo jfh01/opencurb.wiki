@@ -1,0 +1,110 @@
+# Time limited parking with resident exemption
+Vehicles displaying an 'F' or 'N' parking permit may park at any time without time restriction. Vehicles without an 'F' or 'N' permit are limited to two hours of parking between 9am and 6pm.
+
+### **Sign**
+
+<img src="https://s3-us-west-1.amazonaws.com/sfbay-media-library/uploads/2012/08/10003415/6849669853_a0aeee388e_b.jpg" width="200">
+
+### **CurbSpec**
+ 
+```
+{
+  when: {
+    days_of_week: {
+      days: ["Mo", "Tu", "We", "Th", "Fr", "Sa"]
+    },
+    times_of_day: [
+      {from: "0900", until: "1800"}
+    ]
+  },
+  rules: [
+    { // this rule applies to people with F permits
+      rule: "Parking",
+      who: {
+        class: "Resident Permit"
+        subclass: "Zone F"
+      }
+    },
+    { // this rule applies to people with N permits
+      rule: "Parking",
+      who: {
+        class: "Resident Permit"
+        subclass: "Zone N"
+      }
+    },    { // this rule applies to everyone else
+      rule: "Parking",
+      time_limit: {
+        minutes: 120
+      }
+    }
+  ],
+  priority: 4
+}
+```
+
+# Time limited parking with resident exemption and multiple no parking periods
+No vehicles may park between 6pm and 8am daily due to overnight parking restrictions, or between 1pm and 3pm on Wednesday for street cleaning. Between 8am and 6pm, vehicles without a Zone 5 permit are limited to two hours. 
+
+### **Sign**
+
+<img src="https://i.pinimg.com/736x/bd/48/07/bd48078ef3d89b52d0f28f8af9dff714--santa-monica.jpg" width="200">
+
+### **CurbSpec**
+ 
+```
+{
+  when: {
+    times_of_day: [
+      {from: "0000", until: "0800"},
+      {from: "1800", until: "0000"}
+    ]
+  },
+  rules: [
+    {
+      rule: "No Parking"
+      reason: "Overnight parking prohibited"
+    }
+  ],
+  priority: 3
+}
+{
+  when: {
+    days_of_week: {
+      days: ["We"]
+    },
+    times_of_day: [
+      {from: "1300", until: "1500"}
+    ]
+  },
+  rules: [
+    {
+      rule: "No Parking"
+      reason: "Street cleaning" 
+    }
+  ],
+  priority: 2
+}   
+{
+  when: {
+    times_of_day: [
+      {from: "0800", until: "1800"}
+    ]
+  },
+  rules: [
+    { // this rule applies to Zone 5 permits
+      rule: "Parking",
+      who: {
+        class: "Resident Permit"
+        subclass: "Zone 5"
+      }
+    },    { // this rule applies to everyone else
+      rule: "Parking",
+      time_limit: {
+        minutes: 120
+      }
+    }
+  ],
+  priority: 4
+}
+```
+
