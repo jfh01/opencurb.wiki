@@ -1,6 +1,6 @@
 # General
 
-A Timespan object defines a contiguous or non-contiguous period of time. It is used to specify when a [[Regulation]], [[PaymentRequired]], [[PermitRequired]], or [[TimeLimit]] applies. It supports variety of different ways to define time periods, simple and complex.
+A Timespan object defines a contiguous or non-contiguous period of time. It is used to specify when a [[Regulation]] applies. It supports variety of different ways to define time periods, simple and complex.
 
 Some of the concepts supported by Timespan:
 
