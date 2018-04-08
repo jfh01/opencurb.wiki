@@ -163,7 +163,7 @@ Parking is limited to two hours between 8am and 8pm Monday through Saturday. Pay
 }
 ```
 
-# Street cleaning with complex schedule
+# Street cleaning
 No parking allowed between 6am and 8am on the 2nd and 4th Wednesday of each month between April 1st and November 30th of every year.
 
 ### **Sign**
