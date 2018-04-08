@@ -30,7 +30,7 @@ The pages below show real world curb regulations translated into CurbSpec.
 | [[Examples of Complex Regulations]] | Complex scenarios that address multiple user classes, complicated expressions of time, and overlapping regulations |
 
 # Future Enhancements
-* **External referencing for designated periods**: A system to allow arbitrarily designated periods (e.g. "Snow Emergency" or "School Days") to be specifically defined via a static or dynamic (API) referencing system. 
+* **External referencing for designated periods**: Extend [[TimeSpan]] to allow arbitrarily designated periods (e.g. "Snow Emergency" or "School Days") to be specifically defined via a static or dynamic (API) referencing system. 
 
 * **Enhanced payment definition**: A schema to define payment requirements for a given use. Could support the publishing of dynamic parking pricing or user/ time-specific pricing fee structures such as peak period ride share pickup / drop-off fees.
 
