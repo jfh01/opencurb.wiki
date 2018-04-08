@@ -30,7 +30,7 @@ Defines a rule to allow people with a Zone 4 Resident Parking Permit to park.
   reason: "Resident Permit Parking"
   who: [
     { [UserClass]
-      name: "Resident Permit",
+      class: "Resident Permit",
       subclass: "Zone 4"
     }
   ]
