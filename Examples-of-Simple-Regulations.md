@@ -148,3 +148,46 @@ Parking is limited to one hour between 8am and 7pm Monday through Saturday.
   }
 }
 ```
+# Odd/even parking restrictions
+No parking between 2am and 6am on the odd side of the street on odd days and the even side of the street on event days.
+
+### **Sign**
+
+<img src="https://www.gannett-cdn.com/-mm-/5669a6ca8f152154303a7ec32c5b3a37970c3d09/c=227-0-3652-2576&r=x404&c=534x401/local/-/media/Ithaca/2014/10/30/parkingsign.jpg" width="200">
+
+### **CurbSpec**
+ 
+```
+// this regulation applied to odd side
+{ 
+  rules: [ 
+    {
+      rule: "No Parking",
+    }
+  ],
+  priority: 2,
+  when: {
+    time_of_day: [
+      {from: "0200", until: "0600"}
+    ],
+    days_of_month: "odd"
+  }
+}
+
+// this regulation applied to even side
+{ 
+  rules: [ 
+    {
+      rule: "No Parking",
+    }
+  ],
+  priority: 2,
+  when: {
+    time_of_day: [
+      {from: "0200", until: "0600"}
+    ],
+    days_of_month: "even"
+  }
+}
+```
+
