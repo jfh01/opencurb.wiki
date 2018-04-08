@@ -49,7 +49,8 @@ No vehicles may park between 6pm and 8am daily due to overnight parking restrict
 ### **CurbSpec**
  
 ```
-{ // overnight parking regulation
+// overnight parking regulation
+{ 
   when: {
     time_of_day: [
       {from: "0000", until: "0800"},
@@ -63,7 +64,8 @@ No vehicles may park between 6pm and 8am daily due to overnight parking restrict
   priority: 3
 }
 
-{ // street cleaning regulation
+// street cleaning regulation
+{ 
   when: {
     days_of_week: {
       days: ["We"]
@@ -77,7 +79,8 @@ No vehicles may park between 6pm and 8am daily due to overnight parking restrict
   priority: 3
 }   
 
-{ // allowed daytime parking regulation
+// allowed daytime parking regulation
+{ 
   when: {
     time_of_day: {from: "0800", until: "1800"}
   },
