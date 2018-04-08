@@ -69,7 +69,7 @@ All vehicles except permitted construction vehicles are prohibited from standing
   ],
   priority: 2,
   when: {
-    effective_period: {
+    effective_dates: {
       from: "20180409",
       until: "20180409"
     },
@@ -175,7 +175,7 @@ No parking allowed between 6am and 8am on the 2nd and 4th Wednesday of each mont
       days: ["We"],
       occurrence_in_month: ["2nd", "4th"]
     },
-    effective_period: {
+    effective_dates: {
       from: "0401",
       until: "1130
     }
@@ -200,7 +200,7 @@ No parking between 2am and 6am on the odd side of the street on odd days and the
       rule: "No Parking",
     }
   ],
-  priority: 2,
+  priority: 3,
   when: {
     time_of_day: [
       {from: "0200", until: "0600"}
@@ -216,7 +216,7 @@ No parking between 2am and 6am on the odd side of the street on odd days and the
       rule: "No Parking",
     }
   ],
-  priority: 2,
+  priority: 3,
   when: {
     time_of_day: [
       {from: "0200", until: "0600"}
