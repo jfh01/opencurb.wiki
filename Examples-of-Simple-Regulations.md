@@ -66,7 +66,7 @@ All vehicles except permitted construction vehicles are prohibited from standing
       rule: "No Standing",
       reason: "Construction Vehicles Only"
     }
-  ]
+  ],
   priority: 2,
   when: {
     effective_period: {
