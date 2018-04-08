@@ -27,7 +27,5 @@ Once a full stack of prioritized regulations is resolved, there should be only a
 # Examples
 | | |
 | :---- | :---- |
-| [[Examples of Simple Regulations]] | Simple, common regulatory scenarios typically involving one or two basic rules  |
-| [[Examples of Complex Regulations]] | Complex scenarios that address multiple user classes and more complicated expressions of time |
-| [[Examples of Extreme Regulations]] | Don't try this at home |
-| [[Examples of Future Regulation]] | New or emerging regulatory scenarios that can be enabled by CurbSpec | 
+| [[Examples of Simple Regulations]] | Simple regulatory scenarios typically involving one or two basic rules  |
+| [[Examples of Complex Regulations]] | Complex scenarios that address multiple user classes, complicated expressions of time, and overlapping regulations |
