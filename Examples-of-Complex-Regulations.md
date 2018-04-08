@@ -39,6 +39,42 @@ Any vehicle may park at this location, but vehicles without an 'F' or 'N' permit
 }
 ```
 
+# Fixed and variable snow removal
+Between December 1st and April 1st of each year, no one may park between 3am and 7am to facilitate snow removal. Parking is also prohibited when there is more than 2" of snow regardless of the time or date.
+
+### **Sign**
+
+<img src="https://i1.wp.com/blog.spothero.com/wp-content/uploads/2015/12/Chicago-Winter-Overnight-Parking-Ban-Sign.jpg" width="200">
+
+### **CurbSpec**
+ 
+```
+{ 
+  rules: {
+    rule: "No Parking",
+    reason: "Snow Emergency Route"
+  },
+  priority: 2,
+  when: {
+    designated_period: {
+      name: "Snow Over 2 Inches",
+      apply: "only_during"
+    }
+  }
+}
+{ 
+  rules: {
+    rule: "No Parking",
+    reason: "Snow Emergency Route"
+  },
+  priority: 3,
+  when: {
+    effective_dates: {from: "1201", until: "0401"},
+    time_of_day: {from:"0300", until: "0700"
+  }
+}
+```
+
 # Time limited parking with resident exemption and multiple no parking periods
 No vehicles may park between 6pm and 8am daily due to overnight parking restrictions, or between 1pm and 3pm on Wednesday for street cleaning. Between 8am and 6pm, vehicles without a Zone 5 permit are limited to two hours. 
 
