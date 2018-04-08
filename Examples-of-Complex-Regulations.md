@@ -3,7 +3,7 @@ Any vehicle may park at this location, but vehicles without an 'F' or 'N' permit
 
 ### **Sign**
 
-<img src="https://s3-us-west-1.amazonaws.com/sfbay-media-library/uploads/2012/08/10003415/6849669853_a0aeee388e_b.jpg" width="200">
+<img src="https://s3-us-west-1.amazonaws.com/sfbay-media-library/uploads/2012/08/10003415/6849669853_a0aeee388e_b.jpg" width="300">
 
 ### **CurbSpec**
  
@@ -46,7 +46,7 @@ No vehicles may park between 6pm and 8am daily due to overnight parking restrict
 
 ### **Sign**
 
-<img src="https://i.pinimg.com/736x/bd/48/07/bd48078ef3d89b52d0f28f8af9dff714--santa-monica.jpg" width="200">
+<img src="https://i.pinimg.com/736x/bd/48/07/bd48078ef3d89b52d0f28f8af9dff714--santa-monica.jpg" width="300">
 
 ### **CurbSpec**
  
@@ -170,7 +170,7 @@ No vehicles may stop between 3:30pm and 6:30pm Monday through Friday. Truck load
 
 ### **Sign**
 
-<img src="http://www.tiredofparkingtickets.com/community/philadelphia/images/Philly_comp-sign2.jpg" width="300">
+<img src="http://www.tiredofparkingtickets.com/community/philadelphia/images/Philly_comp-sign2.jpg" width="350">
 
 ### **CurbSpec**
  
