@@ -132,9 +132,7 @@ Parking is limited to one hour between 8am and 7pm Monday through Saturday.
   rules: [
     { 
       rule: "Parking",
-      time_limit: {
-        minutes: 60
-      }
+      time_limit: 60
     }
   ],
   priority: 4,
