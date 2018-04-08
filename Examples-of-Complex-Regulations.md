@@ -1,4 +1,4 @@
-# Time limited parking with resident exemption
+# Time limited parking with permit exemption
 Any vehicle may park at this location, but vehicles without an 'F' or 'N' permit are limited to 2 hours between 9am and 6pm Monday through Friday.
 
 ### **Sign**
