@@ -17,9 +17,8 @@ No Stopping is allowed by anyone at any time.
 }
 ```
 
-
-# Unrestricted parking w/ snow emergency
-This regulation defines a No Parking rule during snow emergencies.
+# Snow emergency
+No one may park during snow emergencies.
 
 ### **Sign**
 
@@ -44,6 +43,45 @@ This regulation defines a No Parking rule during snow emergencies.
   }
 }
 ```
+
+# Temporary construction zone
+Only permitted construction vehicles may park between 7am and 4pm on April 9th, 2018.
+
+### **Sign**
+
+<img src="https://lh3.googleusercontent.com/sYoHLHJfiyvNtLxu93Je4LiWEuDdprGUDSCex9Mkt_TPS6Rd-dWF1KpZnzXmB0CAy7pmtYMOILHfZFEmwPh3ULPiVbdOmwjqTfxMkga4YRHRPust4XcfBEwGBqScnx5_Cxh322N03kZO9y0yKWuNs_Rah7cyZG-wfsb_6muHDV8iD2t_M1IdFVPA7i_UCcHQN-4tvFaO7p1tFgKQof0i-6Yqeq8BbTCjv33MF4iTCrcm4FilN5WkII-ZZVdF_ssxjc4G3kWBRskEhSRLJyvBgpoi0q_snqGMtleYjQVyLKCjfRwrLwyE8pOLCCmpoWA4otNVkK52aI5N7mq1JM0Afq24PbLYCTVY1BG08_Ez1QcVm4Os8246KPBLB8O_8tggr-0ZXh_-RP_fBI6k_otojx4p25DhAuYwEyb5fYhuwvHjM_52ecfHeosz-WLw6aN7zgE2Vh7lXT9_XlrWE6WiHry-b8yKfw-GoTAEtzIPnG6qwuO2BUSjXLSKsS3bTTR57d1PUxGumJ-2ugRg8E5eZ1b4JduhYhq4AR6TOV_ZorWrzvWOIGNmLAJ7sY2-g-J3CxNpV9bh7duMa5lRTxKuQ9C_9merBaDMnhGiD_ieku8TofX-m12mJ7DWE5ThRh70tiWeZ--IyeCDjzlN5ZjH8cxVHB_C3rkuxQ=w1080-h1476-no" width="200">
+
+### **CurbSpec**
+ 
+```
+{ 
+  rules: [ 
+    { // applies to construction vehicles
+      rule: "Parking",
+      who: {
+        class: "Construction Vehicles"
+      }
+    },
+    { // applies to everyone else
+      rule: "No Parking",
+      reason: "Construction Vehicles Only"
+    }
+  ]
+  priority: 2,
+  when: {
+    effective_period: {
+      from: "20180409",
+      until: "20180409"
+    },
+    times_of_day: {
+      [from: "0700", until: "1600"]
+    }
+  }
+}
+```
+
+
+
 
 # Resident parking
 This regulation applies on Monday through Saturday, except holidays. The first rule allows parking by permit holders. The second rule disallows parking by everyone else. 
