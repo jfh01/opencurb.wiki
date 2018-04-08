@@ -17,9 +17,9 @@ Some of the concepts supported by Timespan:
 # Definition
 | field name | format  | description | example | 
 | :--- | :--- | :--- | :--- |
-| effective_period | `object` | A specific range of dates that define a span of time or a range of dates that will occur every year | |
-| effective_period.from | `string` (`MMDD` or `YYYYMMDD`) | The beginning date of a time period. This is either a full date or a month and day that will define the timespan on an annual basis | `20180802` or `0401` |
-| effective_period.until | `string` (`MMDD` or `YYYYMMDD`) | The ending date of a time period. This is either a full date or a month and day that will define the timespan on an annual basis | `20180805` or `1130` | 
+| effective_dates | `object` | A specific range of dates that define a span of time or a range of dates that will occur every year | |
+| effective_dates.from | `string` (`MMDD` or `YYYYMMDD`) | The beginning date of a time period. This is either a full date or a month and day that will define the timespan on an annual basis | `20180802` or `0401` |
+| effective_dates.until | `string` (`MMDD` or `YYYYMMDD`) | The ending date of a time period. This is either a full date or a month and day that will define the timespan on an annual basis | `20180805` or `1130` | 
 | days_of_week | `object` | Determines which days of the week will be included in a timespan. 
 | days_of_week.days | `enum` (values: `Mo Tu We Th Fr Sa Su`) | List of days to include in the timespan | To specify weekdays: `["Mo", "Tu", "We", "Th", "Fr"]` |
 | days_of_week.occurrence_in_month | `enum` (values: `1st 2nd 3rd 4th 5th last`) | Modifier to indicate which occurrences of the specified days within the month to include in the timespan | `["1st", "3rd"]` |
@@ -101,7 +101,7 @@ Timespan applies during designated construction hours (7am until 7pm) for the da
     from: "0700", 
     until: "1900"
   },
-  effective_period: {
+  effective_dates: {
     from: "20180802",
     until: "20180805"
   }
@@ -117,7 +117,7 @@ Timespan applies on odd number days between December 1st and March 31st from 1am
     from: "0100", 
     until: "0600"
   },
-  effective_period: {
+  effective_dates: {
     from: "1201",
     until: "0331"
   }
@@ -136,7 +136,7 @@ Timespan applies between 11am and 1pm on the 2nd and 4th Tuesday of every month 
     from: "1100", 
     until: "1300"
   },
-  effective_period: {
+  effective_dates: {
     from: "0401",
     until: "1130"
   }
