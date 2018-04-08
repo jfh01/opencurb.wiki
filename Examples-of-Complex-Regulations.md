@@ -49,6 +49,7 @@ Between December 1st and April 1st of each year, no one may park between 3am and
 ### **CurbSpec**
  
 ```
+// regulation that applies after a specific amount of snowfall
 { 
   rules: {
     rule: "No Parking",
@@ -62,6 +63,8 @@ Between December 1st and April 1st of each year, no one may park between 3am and
     }
   }
 }
+
+// regulation that applies during the winter regardless of snowfall
 { 
   rules: {
     rule: "No Parking",
