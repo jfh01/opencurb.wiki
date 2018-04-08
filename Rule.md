@@ -9,8 +9,8 @@ If a Rule does not specify a `who` field, it will be assumed to apply to all cur
 | rule | `string` | The primary rule that this regulation is applying. Should be broadly defined and not include details about time or user-specific restrictions. | `Parking` or `No Stopping` or `Taxi Stand` |
 | reason | `string` | An optional human-readable explanation that adds context to the rule | `Street Cleaning` or `Construction Zone` |
 | who | `object` | A [[UserClass]] object that defines _who_ the regulation applies to. If not specified, regulation will be assumed to apply to all users. | |
-| time_limit | `object`  | A [[TimeLimit]] object that defines the length of time the curb may be used under this rule | | 
-| payment | `object` | A [[Payment]] object that defines costs associated with the use of the curb under this rule | |
+| time_limit | `integer`  | Defines the length of time (in minutes) the curb may be used under this rule | | 
+| payment | `enum` (`yes` or `no`) | Indicates whether payment is required [FUTURE: extend CurbSpec to define payment rules/amounts]  | |
 
 # Examples
 
@@ -43,8 +43,16 @@ Allows parking for handicap users with a 3 hour time limit.
   who: { 
     class: "Handicap"
   },
-  time_limit: {
-    minutes: 180
-  } 
+  time_limit: 180
+}
+```
+
+### Meter parking with time limit
+Anyone may park for up to two hours with payment
+```
+{
+  rule: "Parking",
+  time_limit: 120,
+  payment: "yes"
 }
 ```
