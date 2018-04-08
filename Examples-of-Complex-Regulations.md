@@ -13,9 +13,7 @@ Any vehicle may park at this location, but vehicles without an 'F' or 'N' permit
     days_of_week: {
       days: ["Mo", "Tu", "We", "Th", "Fr"]
     },
-    time_of_day: [
-      {from: "0900", until: "1800"}
-    ]
+    time_of_day: {from: "0900", until: "1800"}
   },
   rules: [
     { // this rule applies to people with F permits
@@ -58,12 +56,10 @@ No vehicles may park between 6pm and 8am daily due to overnight parking restrict
       {from: "1800", until: "0000"}
     ]
   },
-  rules: [
-    {
-      rule: "No Parking"
-      reason: "Overnight parking prohibited"
-    }
-  ],
+  rules: {
+    rule: "No Parking"
+    reason: "Overnight parking prohibited"
+  },
   priority: 3
 }
 
@@ -72,24 +68,18 @@ No vehicles may park between 6pm and 8am daily due to overnight parking restrict
     days_of_week: {
       days: ["We"]
     },
-    time_of_day: [
-      {from: "1300", until: "1500"}
-    ]
+    time_of_day: {from: "1300", until: "1500"}
   },
-  rules: [
-    {
-      rule: "No Parking"
-      reason: "Street cleaning" 
-    }
-  ],
+  rules: {
+    rule: "No Parking"
+    reason: "Street cleaning" 
+  },
   priority: 2
 }   
 
 { // allowed daytime parking regulation
   when: {
-    time_of_day: [
-      {from: "0800", until: "1800"}
-    ]
+    time_of_day: {from: "0800", until: "1800"}
   },
   rules: [
     { // this rule applies to Zone 5 permits
@@ -128,11 +118,9 @@ No vehicles may stop between 7am and 9:30am or between 4pm and 6:30pm Monday thr
       {from: "1600", until: "1830"}
     ]
   },
-  rules: [
-    {
-      rule: "No Stopping"
-    }
-  ],
+  rules: {
+    rule: "No Stopping"
+  },
   priority: 3
 }
 
@@ -142,7 +130,7 @@ No vehicles may stop between 7am and 9:30am or between 4pm and 6:30pm Monday thr
     days_of_week: {
       days: ["Mo", "Tu", "We", "Th", "Fr"]
     },
-    times_of_day: [
+    time_of_day: [
       {from: "0930", until: "1600"},
       {from: "1830", until: "1930"}
     ]
@@ -181,9 +169,7 @@ No vehicles may stop between 3:30pm and 6:30pm Monday through Friday. Truck load
     days_of_week: {
       days: ["Mo", "Tu", "We", "Th", "Fr"]
     },
-    time_of_day: [
-      {from: "1530", until: "1830"}
-    ]
+    time_of_day: {from: "1530", until: "1830"}
   },
   rules: [
     {
@@ -199,9 +185,7 @@ No vehicles may stop between 3:30pm and 6:30pm Monday through Friday. Truck load
     days_of_week: {
       days: ["Mo", "Tu", "We", "Th", "Fr"]
     },
-    times_of_day: [
-      {from: "0600", until: "1000"}
-    ]
+    times_of_day: {from: "0600", until: "1000"}
   },
   rules: [
     { // rule applies to trucks
@@ -230,12 +214,10 @@ No vehicles may stop between 3:30pm and 6:30pm Monday through Friday. Truck load
       {from: "1830", until: "2200"},
     ]
   },
-  rules: [
-    { 
-      rule: "Parking",
-      time_limit: 120
-    }
-  ],
+  rules: { 
+    rule: "Parking",
+    time_limit: 120
+  },
   priority: 4
 }   
 
@@ -245,16 +227,12 @@ No vehicles may stop between 3:30pm and 6:30pm Monday through Friday. Truck load
     days_of_week: {
       days: ["Sa", "Su"]
     },
-    times_of_day: [
-      {from: "0800", until: "2200"}
-    ]
+    times_of_day: {from: "0800", until: "2200"}
   },
-  rules: [
-    { 
-      rule: "Parking",
-      time_limit: 120
-    }
-  ],
+  rules: { 
+    rule: "Parking",
+    time_limit: 120
+  },
   priority: 4
 }   
 ```
