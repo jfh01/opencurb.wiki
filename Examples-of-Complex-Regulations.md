@@ -67,6 +67,7 @@ No vehicles may park between 6pm and 8am daily due to overnight parking restrict
   ],
   priority: 3
 }
+
 { // street cleaning regulation
   when: {
     days_of_week: {
@@ -84,6 +85,7 @@ No vehicles may park between 6pm and 8am daily due to overnight parking restrict
   ],
   priority: 2
 }   
+
 { // allowed daytime parking regulation
   when: {
     times_of_day: [
