@@ -74,7 +74,7 @@ No vehicles may park between 6pm and 8am daily due to overnight parking restrict
     rule: "No Parking"
     reason: "Street cleaning" 
   },
-  priority: 2
+  priority: 3
 }   
 
 { // allowed daytime parking regulation
@@ -237,7 +237,120 @@ No vehicles may stop between 3:30pm and 6:30pm Monday through Friday. Truck load
 }   
 ```
 
-http://upload.wikimedia.org/wikipedia/commons/6/63/Hammersmith_%26_Fulham_roadside_parking_restriction_notice.jpg
+# Hybrid resident only and meter parking
+Only vehicles with a Zone F permit may park from 6:30pm to 8:00pm Monday through Saturday, and from 2pm to 4pm on Saturday. Anyone may park from 9am until 6:30pm Monday through Friday, and from 9am to 2pm and 4pm to 6:30pm on Saturday, but vehicles without a Zone F permit must pay.
+
+### **Sign**
+
+<img src="http://upload.wikimedia.org/wikipedia/commons/6/63/Hammersmith_%26_Fulham_roadside_parking_restriction_notice.jpg" width="350">
+
+### **CurbSpec**
+ 
+```
+// allowed weekday parking regulation
+{ 
+  when: {
+    days_of_week: {
+      days: ["Mo", "Tu", "We", "Th", "Fr"]
+    },
+    time_of_day: {from: "0900", until: "1830"}
+  },
+  rules: [
+    {
+      rule: "Parking"
+      who: {
+        class: "Permit",
+        subclass: "Zone F"
+      },
+      payment: "no" // this the default, but specified here for clarity
+    },
+    { // applies to everyone else
+      rule: "Parking"
+      payment: "yes"
+    }
+  ],
+  priority: 4
+}
+
+// weekday resident only parking regulation
+{ 
+  when: {
+    days_of_week: {
+      days: ["Mo", "Tu", "We", "Th", "Fr"]
+    },
+    time_of_day: {from: "1830", until: "2000"}
+  },
+  rules: [
+    {
+      rule: "Parking"
+      who: {
+        class: "Permit",
+        subclass: "Zone F"
+      }
+    },
+    { // applies to everyone else
+      rule: "No Parking"
+    }
+  ],
+  priority: 4
+}
+
+// allowed Saturday parking regulation
+{ 
+  when: {
+    days_of_week: {
+      days: ["Sa"]
+    },
+    time_of_day: [
+      {from: "0900", until: "1400"},
+      {from: "1600", until: "1830"}
+    ]
+  },
+  rules: [
+    {
+      rule: "Parking"
+      who: {
+        class: "Permit",
+        subclass: "Zone F"
+      },
+      payment: "no" // this the default, but specified here for clarity
+    },
+    { // applies to everyone else
+      rule: "Parking"
+      payment: "yes"
+    }
+  ],
+  priority: 4
+}
+
+// Saturday resident only parking regulation
+{ 
+  when: {
+    days_of_week: {
+      days: ["Sa"]
+    },
+    time_of_day: [
+      {from: "1400", until: "1600"},
+      {from: "1830", until: "2000"}
+    ]
+  },
+  rules: [
+    {
+      rule: "Parking"
+      who: {
+        class: "Permit",
+        subclass: "Zone F"
+      }
+    },
+    { // applies to everyone else
+      rule: "No Parking"
+    }
+  ],
+  priority: 4
+}
+
+```
+
 
 http://shashp.com/images/ticketfree/parkingsigns.jpg
 
