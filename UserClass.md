@@ -8,7 +8,7 @@ A given vehicle may fall into multiple user classes depending on activity and ci
 # Definition
 | field | format  | description | example | 
 | :--- | :--- | :--- | :--- |
-| name | `string` | The name of a user class | `Resident Permit` or `Ride Share` or `Food Truck` |
+| class | `string` | The identifier of a user class | `Resident Permit` or `Ride Share` or `Food Truck` |
 | subclass | `string` | An optional secondary identifier for a class of user. Useful for subdividing permit holders by zone or other designation | `Zone 4` |
 
 # Examples
@@ -17,7 +17,7 @@ A given vehicle may fall into multiple user classes depending on activity and ci
 Defines a class for vehicles operating as food trucks
 ```
 {
-  name: "Food Truck"
+  class: "Food Truck"
 }
 ```
 
@@ -25,7 +25,7 @@ Defines a class for vehicles operating as food trucks
 Defines a class for vehicles displaying a Zone 4 Resident Permit.
 ```
 {
-  name: "Resident Permit",
+  class: "Resident Permit",
   subclass: "Zone 4"
 }
 ```
@@ -34,11 +34,11 @@ Defines a class for vehicles displaying a Zone 4 Resident Permit.
 Two user classes for trucks, depending on length of vehicle. Could allow for large truck parking restrictions that would not apply to smaller trucks.
 ```
 {
-  name: "Truck",
+  class: "Truck",
   subclass: "25ft or less"
 }
 {
-  name: "Truck",
+  class: "Truck",
   subclass: "over 25ft"
 }
 ```
@@ -46,11 +46,11 @@ Two user classes for trucks, depending on length of vehicle. Could allow for lar
 Defines car share spaces with subclasses for specific operations. This would allow for certain spaces to be reserved for specific operators while also allowing the creation of floating car share spaces to be used by any operator.
 ```
 {
-  name: "Car Share",
+  class: "Car Share",
   subclass: "Zipcar"
 }
 {
-  name: "Car Share",
+  class: "Car Share",
   subclass: "Car2Go"
 }
 ```
