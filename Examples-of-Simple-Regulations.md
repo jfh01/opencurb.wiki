@@ -115,12 +115,12 @@ Parking allowed only for resident permit holders Monday through Saturday, except
 }
 ```
 
-# Limited time parking
-Parking is limited to one hour between 8am and 7pm Monday through Saturday.
+# Time limited meter parking
+Parking is limited to two hours between 8am and 8pm Monday through Saturday. Payment is required.
 
 ### **Sign**
 
-<img src="https://cdn.xl.thumbs.canstockphoto.com/parking-sign-stock-images_csp18369758.jpg" width="200">
+<img src="https://hips.htvapps.com/htv-prod/ibmig/cms/image/wcvb/40895610-boston-parking-sign-generic-0726-jpg.jpg?crop=1.00xw:1.00xh;0,0&resize=1200:*" width="350">
 
 ### **CurbSpec**
  
@@ -129,7 +129,8 @@ Parking is limited to one hour between 8am and 7pm Monday through Saturday.
   rules: [
     { 
       rule: "Parking",
-      time_limit: 60
+      time_limit: 120,
+      payment: "yes"
     }
   ],
   priority: 4,
@@ -138,7 +139,7 @@ Parking is limited to one hour between 8am and 7pm Monday through Saturday.
       days: ["Mo", "Tu", "We", "Th", "Fr", "Sa"]
     },
     time_of_day: [
-      {from: "0800", until: "1900"}
+      {from: "0800", until: "2000"}
     ]
   }
 }
