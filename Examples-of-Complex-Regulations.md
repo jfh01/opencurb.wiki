@@ -39,7 +39,7 @@ Any vehicle may park at this location, but vehicles without an 'F' or 'N' permit
 }
 ```
 
-# Time limited parking with resident exemption and multiple no parking periods
+# Time limited parking with permit exemption and multiple no parking periods
 No vehicles may park between 6pm and 8am daily due to overnight parking restrictions, or between 1pm and 3pm on Wednesday for street cleaning. Between 8am and 6pm, vehicles without a Zone 5 permit are limited to two hours. 
 
 ### **Sign**
