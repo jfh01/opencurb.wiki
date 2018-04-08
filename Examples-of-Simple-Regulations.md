@@ -149,7 +149,7 @@ Parking is limited to one hour between 8am and 7pm Monday through Saturday.
 }
 ```
 # Odd/even parking restrictions
-No parking between 2am and 6am on the odd side of the street on odd days and the even side of the street on event days.
+No parking between 2am and 6am on the odd side of the street on odd days and the even side of the street on even days.
 
 ### **Sign**
 
@@ -158,7 +158,7 @@ No parking between 2am and 6am on the odd side of the street on odd days and the
 ### **CurbSpec**
  
 ```
-// this regulation applied to odd side
+// this regulation applied to odd side locations
 { 
   rules: [ 
     {
@@ -174,7 +174,7 @@ No parking between 2am and 6am on the odd side of the street on odd days and the
   }
 }
 
-// this regulation applied to even side
+// this regulation applied to even side locations
 { 
   rules: [ 
     {
