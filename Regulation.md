@@ -25,6 +25,13 @@ For any particular combination of _who_, _what_, _when_, and _priority_, there s
 | priority | `int` (values: `1-4`) | Determines when this regulation should supersede or be superseded per the list of [[regulation priorities]] | |
 
 # Examples
+| | |
+| :---- | :---- |
+| [[Examples of Simple Regulations]] | Simple, common regulatory scenarios typically involving one or two basic rules  |
+| [[Examples of Complex Regulations]] | Complex scenarios that address multiple user classes and more complicated expressions of time |
+| [[Examples of Extreme Regulations]] | Don't try this at home |
+| [[Examples of Future Regulation]] | New or emerging regulatory scenarios that can be enabled by CurbSpec | 
+
 ## Basic Regulations
 
 ### No Stopping 
