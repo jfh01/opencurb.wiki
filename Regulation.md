@@ -3,7 +3,7 @@ A Regulation defines what is allowed or prohibited at a section of curb during a
 
 Conceptually a regulation has three parts:
 
-* _**when**:_ When is this regulation in effect
+* _**when**:_ When is this regulation in effect ([[TimeSpan]])
 * _**rules**:_ One or more [[Rules|Rule]] that may be applied when the regulation is in effect
 * _**[[priority|Regulation priorities]]**:_ How should this regulation supersede or be superseded by others
 
