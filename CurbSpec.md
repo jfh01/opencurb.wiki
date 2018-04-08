@@ -20,3 +20,10 @@ CurbSpec is a data standard for describing urban curb regulations. It exists to 
 | ***[[Rule]]*** | A [[Regulation]] may have one or more rules that define what particular curb users can and cannot do when the [[Regulation]] is in effect | 
 | ***[[Timespan]]*** | Defines a span of time when a [[Regulation]] applies |
 | ***[[UserClass]]*** | Defines a category of road user. Can be used to denote permit holders, vehicle types, or vehicle function. |
+
+# Examples
+The pages below show real world curb regulations translated into CurbSpec.
+| | |
+| :---- | :---- |
+| [[Examples of Simple Regulations]] | Simple regulatory scenarios typically involving one or two basic rules  |
+| [[Examples of Complex Regulations]] | Complex scenarios that address multiple user classes, complicated expressions of time, and overlapping regulations |
