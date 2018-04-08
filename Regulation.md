@@ -7,11 +7,10 @@ Conceptually a regulation has three parts:
 * _**rules**:_ One or more [[Rules|Rule]] that may be applied when the regulation is in effect
 * _**[[priority|Regulation priorities]]**:_ How should this regulation supersede or be superseded by others
 
-[[Rules]] have three parts:
+Conceptually, [[Rules]] have thwo parts:
 
 * _**who**:_ To whom does the regulation apply
-* _**what**:_ What policy applies when the rule is in effect 
-* _**conditions** (optional):_ Other policies that impact the curb use
+* _**what**:_ What use policies applies when the rule is in effect 
 
 Once a full set of prioritized regulations is resolved, there should be only a single applicable [[Rule]] at a given location on the curb for any particular combination of _who_ and _when_. In some cases, there will be no applicable [[Rule]].
 
