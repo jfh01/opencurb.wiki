@@ -39,7 +39,7 @@ No Stopping is allowed by anyone at any time.
 ```
 {
   rules: [
-    { [Rule]
+    { 
       rule: "No Stopping"
     },
   priority: 4
