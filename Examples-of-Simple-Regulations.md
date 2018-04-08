@@ -45,7 +45,7 @@ No one may park during snow emergencies.
 ```
 
 # Temporary construction zone
-Only permitted construction vehicles may park between 7am and 4pm on April 9th, 2018.
+All vehicles except permitted construction vehicles are prohibited from standing between 7am and 4pm on April 9th, 2018.
 
 ### **Sign**
 
@@ -63,7 +63,7 @@ Only permitted construction vehicles may park between 7am and 4pm on April 9th, 
       }
     },
     { // applies to everyone else
-      rule: "No Parking",
+      rule: "No Standing",
       reason: "Construction Vehicles Only"
     }
   ]
