@@ -73,7 +73,7 @@ All vehicles except permitted construction vehicles are prohibited from standing
       from: "20180409",
       until: "20180409"
     },
-    times_of_day: {
+    time_of_day: {
       [from: "0700", until: "1600"]
     }
   }
@@ -142,10 +142,9 @@ Parking is limited to one hour between 8am and 7pm Monday through Saturday.
     days_of_week: {
       days: ["Mo", "Tu", "We", "Th", "Fr", "Sa"]
     },
-    time_of_day: {
-      from: "0800",
-      until: "1900"
-    }
+    time_of_day: [
+      {from: "0800", until: "1900"}
+    ]
   }
 }
 ```
