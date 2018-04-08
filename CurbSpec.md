@@ -32,6 +32,6 @@ The pages below show real world curb regulations translated into CurbSpec.
 # Future Enhancements
 * **External referencing for designated periods**: A schema to allow arbitrarily designated periods (e.g. "Snow Emergency" or "School Days") to be specifically defined via a static or dynamic (API) referencing system. 
 
-* **Enhanced payment definition**: A schema to define payment requirements for a given use. Could support dynamic pricing, user-specific pricing scenarios such as ride share pickup / drop-off fees.
+* **Enhanced payment definition**: A schema to define payment requirements for a given use. Could support dynamic parking pricing or user-specific pricing scenarios such as ride share pickup / drop-off fees.
 
-* **Cross-jurisdictional allowed use mapping**: A mechanism to translate [[Rules|Rule]] (which are locally defined in their meaning) into a standardized list of activities. This would, for example, allow a cross-jurisdictional understanding of where activities like passenger loading could take place.
+* **Cross-jurisdictional allowed use mapping**: A mechanism to translate [[Rules|Rule]] (which are locally defined in their meaning) into a standardized, cross-jurisdictional list of activities. This would, for example, allow automated interpretation of local rules to determine where activities like passenger loading could take place.
