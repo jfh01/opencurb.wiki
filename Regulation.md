@@ -3,10 +3,10 @@ A regulation defines what is allowed or prohibited at a section of curb during a
 
 It is possible to fully resolve all the applicable regulations at a given location to determine whether a given use scenario is allowed by a particular user at a particular time. It is also possible to programmatically identify locations with conflicting or ambiguous regulations.
 
-Conceptually a regulation has two parts:
+Conceptually a regulation has three parts:
 
-* _**when**:_ When does the regulation apply?
-* _**rules**:_ One or more rules that may up the regulation
+* _**when**:_ When is this regulation in effect
+* _**rules**:_ One or more [[Rules|Rule]] that may be applied when the regulation is in effect
 * _**[[priority|Regulation priorities]]**:_ How should this regulation supersede or be superseded by others
 
 Rules have three parts:
