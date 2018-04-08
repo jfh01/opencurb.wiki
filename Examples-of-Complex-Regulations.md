@@ -34,9 +34,7 @@ Any vehicle may park at this location, but vehicles without an 'F' or 'N' permit
     },
     { // this rule applies to everyone else
       rule: "Parking",
-      time_limit: {
-        minutes: 120
-      }
+      time_limit: 120
     }
   ],
   priority: 4
@@ -102,9 +100,7 @@ No vehicles may park between 6pm and 8am daily due to overnight parking restrict
       }
     },    { // this rule applies to everyone else
       rule: "Parking",
-      time_limit: {
-        minutes: 120
-      }
+      time_limit: 120
     }
   ],
   priority: 4
@@ -155,9 +151,7 @@ No vehicles may stop between 3:30pm and 6:30pm Monday through Friday. Truck load
       who: {
         class: "truck"
       },
-      time_limit: {
-        minutes: 60
-      }
+      time_limit: 60
     },
     { // rule applies to everyone else
       rule: "No Parking"
@@ -181,9 +175,7 @@ No vehicles may stop between 3:30pm and 6:30pm Monday through Friday. Truck load
   rules: [
     { 
       rule: "Parking",
-      time_limit: {
-        minutes: 120
-      }
+      time_limit: 120
     }
   ],
   priority: 4
@@ -202,9 +194,7 @@ No vehicles may stop between 3:30pm and 6:30pm Monday through Friday. Truck load
   rules: [
     { 
       rule: "Parking",
-      time_limit: {
-        minutes: 120
-      }
+      time_limit: 120
     }
   ],
   priority: 4
