@@ -1,7 +1,7 @@
 # General
 A Regulation defines what is allowed or prohibited at a section of curb during a particular [[TimeSpan]]. A given Regulation has one more [[Rules|Rule]] which may apply to different classes of users ([[UserClasses|UserClass]]).
 
-Conceptually a regulation has three parts:
+A regulation has three parts:
 
 * _**when**:_ When is this regulation in effect ([[TimeSpan]])
 * _**rules**:_ One or more [[Rules|Rule]] that may be applied when the regulation is in effect
