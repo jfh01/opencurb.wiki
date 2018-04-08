@@ -222,7 +222,7 @@ No parking between 2am and 6am on the odd side of the street on odd days and the
 ```
 
 # Prohibit specific users
-No parking by Kardashians.
+No parking by Kardashians at any time.
 
 ### **Sign**
 
