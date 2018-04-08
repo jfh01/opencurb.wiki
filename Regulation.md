@@ -1,5 +1,5 @@
 # General
-A regulation defines [[Rules|Rule]] that are applied to a span of curb during a particular [[TimeSpan]]. A given regulation has one more [[Rules|Rule]] which may apply to different road users ([[UserClasses|UserClass]]).
+A regulation defines what is allowed or prohibited at a section of curb during a particular [[TimeSpan]]. A given regulation has one more [[Rules|Rule]] which may apply to different road users ([[UserClasses|UserClass]]).
 
 It is possible to fully resolve all the applicable regulations at a given location to determine whether a given use scenario is allowed by a particular user at a particular time. It is also possible to programmatically identify locations with conflicting or ambiguous regulations.
 
@@ -15,7 +15,7 @@ Rules have three parts:
 * _**what**:_ What rule applies 
 * _**conditions** (optional):_ Other policies that impact the curb use
 
-For any particular combination of _who_, _what_, _when_, and _priority_, there should be only a single applicable regulation at a given point on the curb.
+Once a full stack of regulations is resolved, there should be only a single applicable [[Rule]] at a given location on the curb for any particular combination of _who_ and _when_.
 
 # Definition
 | field name | format  | description | example | 
@@ -31,4 +31,3 @@ For any particular combination of _who_, _what_, _when_, and _priority_, there s
 | [[Examples of Complex Regulations]] | Complex scenarios that address multiple user classes and more complicated expressions of time |
 | [[Examples of Extreme Regulations]] | Don't try this at home |
 | [[Examples of Future Regulation]] | New or emerging regulatory scenarios that can be enabled by CurbSpec | 
-
