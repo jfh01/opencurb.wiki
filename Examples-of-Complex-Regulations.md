@@ -240,7 +240,7 @@ No vehicles may stop between 3:30pm and 6:30pm Monday through Friday. Truck load
 }   
 ```
 
-# Hybrid resident only and meter parking
+# Hybrid permit only and meter parking with user-specific payment rules
 Only vehicles with a Zone F permit may park from 6:30pm to 8:00pm Monday through Saturday, and from 2pm to 4pm on Saturday. Anyone may park from 9am until 6:30pm Monday through Friday, and from 9am to 2pm and 4pm to 6:30pm on Saturday, but vehicles without a Zone F permit must pay.
 
 ### **Sign**
