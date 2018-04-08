@@ -18,11 +18,11 @@ Rules have three parts:
 Once a full stack of prioritized regulations is resolved, there should be only a single applicable [[Rule]] at a given location on the curb for any particular combination of _who_ and _when_.
 
 # Definition
-| field name | format  | description | example | 
-| :--- | :--- | :--- | :--- |
-| when | `object` | A [[Timespan]] object that determines _when_ the regulation applies ||
+| field name | format  | description |
+| :--- | :--- | :--- | 
+| when | `object` | A [[Timespan]] object that determines _when_ the regulation applies |
 | rules | `object` or `array` | One or more [[Rule]] objects that may apply when the regulation is in effect |
-| priority | `int` (values: `1-4`) | Determines when this regulation should supersede or be superseded per the list of [[regulation priorities]] | |
+| priority | `int` (values: `1-4`) | Determines when this regulation should supersede or be superseded per the list of [[regulation priorities]] | 
 
 # Examples
 | | |
