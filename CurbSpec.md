@@ -17,7 +17,7 @@ CurbSpec is a common language on which many things can be built, including rules
 # Data Model
 | Object | Description |
 | :--- | :--- | 
-| ***[[Location]]*** | Specifies one or more sections of curb using a linear referencing model [NOT YET DEFINED] |
+| ***[[Location]]*** | Specifies one or more sections of curb using a linear referencing model [NOT YET DEFINED - Build on existing LR system like [SharedStreets Reference System](https://github.com/sharedstreets/sharedstreets-ref-system)] |
 | ***[[Regulation]]*** | A [[Location]] may have one or more regulations that determine what is allowed or forbidden during a particular period of time |
 | ***[[Rule]]*** | A [[Regulation]] may have one or more rules that define what particular curb users can and cannot do when the [[Regulation]] is in effect | 
 | ***[[Timespan]]*** | Defines the time period when a [[Regulation]] is in effect. |
