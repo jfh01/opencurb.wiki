@@ -14,6 +14,14 @@ CurbSpec is a common language on which many things can be built, including rules
 
 1. ***Future-friendly:*** How we use the curb is changing. Cities are adjusting parking prices based on demand, new transportation services are arriving on our streets, and vehicles without humans behind the wheel will one day deliver people and goods to the curb. CurbSpec exists to help make these futures a reality and will grow and adapt as urban mobility evolves.
 
+# Examples
+The pages below show real world curb regulations translated into CurbSpec.
+
+| | |
+| :---- | :---- |
+| [[Examples of Simple Regulations]] | Simple regulatory scenarios typically involving one or two basic rules  |
+| [[Examples of Complex Regulations]] | Complex scenarios that address multiple user classes, complicated expressions of time, and overlapping regulations |
+
 # Data Model
 | Object | Description |
 | :--- | :--- | 
@@ -22,14 +30,6 @@ CurbSpec is a common language on which many things can be built, including rules
 | ***[[Rule]]*** | A [[Regulation]] may have one or more rules that define what particular curb users can and cannot do when the [[Regulation]] is in effect | 
 | ***[[Timespan]]*** | Defines the time period when a [[Regulation]] is in effect. |
 | ***[[UserClass]]*** | Defines a category of curb user. Can be used to denote permit holders, vehicle types, or vehicle function. |
-
-# Examples
-The pages below show real world curb regulations translated into CurbSpec.
-
-| | |
-| :---- | :---- |
-| [[Examples of Simple Regulations]] | Simple regulatory scenarios typically involving one or two basic rules  |
-| [[Examples of Complex Regulations]] | Complex scenarios that address multiple user classes, complicated expressions of time, and overlapping regulations |
 
 # Future Enhancements
 * **External referencing for designated periods**: Extend [[TimeSpan]] to allow arbitrarily designated periods (e.g. "Snow Emergency" or "School Days") to be specifically defined via a static or dynamic (API) referencing system. 
