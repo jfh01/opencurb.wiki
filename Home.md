@@ -1,1 +1,1 @@
-This page moved to [[https://github.com/jfh01/CurbSpec]].
+https://github.com/jfh01/CurbSpec
