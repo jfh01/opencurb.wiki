@@ -1,1 +1,1 @@
-Welcome to the opencurb wiki!
+This page moved to [[https://github.com/jfh01/CurbSpec]].
